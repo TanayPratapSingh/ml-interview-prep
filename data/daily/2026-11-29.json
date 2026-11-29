@@ -1,0 +1,260 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T18:44:45Z",
+ "counts": {
+  "jobs_open": 856,
+  "jobs_new": 0,
+  "papers": 10,
+  "posts": 2,
+  "hn": 9,
+  "reddit": 0,
+  "videos": 0,
+  "interview_intel": 0,
+  "errors": 9
+ },
+ "jobs_new": [],
+ "papers": [
+  {
+   "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+   "url": "https://huggingface.co/papers/2611.34051",
+   "arxiv": "https://arxiv.org/abs/2611.34051",
+   "upvotes": 140,
+   "github": "",
+   "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and ...",
+   "published": "2026-11-25T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+   "url": "https://huggingface.co/papers/2611.34232",
+   "arxiv": "https://arxiv.org/abs/2611.34232",
+   "upvotes": 116,
+   "github": "https://github.com/OS-Copilot/OS-Omni",
+   "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and ...",
+   "published": "2026-11-25T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+   "url": "https://huggingface.co/papers/2611.34813",
+   "arxiv": "https://arxiv.org/abs/2611.34813",
+   "upvotes": 67,
+   "github": "",
+   "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable ...",
+   "published": "2026-11-25T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+   "url": "https://huggingface.co/papers/2611.31619",
+   "arxiv": "https://arxiv.org/abs/2611.31619",
+   "upvotes": 60,
+   "github": "https://github.com/therealram18/vernier",
+   "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect. We call that quantity the resolution of a board and introduce Vernier, a tool that computes it from ...",
+   "published": "2026-11-23T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
+   "url": "https://huggingface.co/papers/2611.34457",
+   "arxiv": "https://arxiv.org/abs/2611.34457",
+   "upvotes": 37,
+   "github": "https://github.com/2kxx/ProxyGenBench",
+   "summary": "Recent video generators produce realistic videos, yet controlling how scenes unfold remains challenging. Structural proxies, such as animated 3D blockouts, guide generation by specifying scene layout, motion, camera behavior, and event order. However, these coarse inputs leave details unspecified and may contain artifacts that should not be reproduced. Successful proxy-guided generation must therefore Preserve ...",
+   "published": "2026-11-25T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
+   "url": "https://huggingface.co/papers/2611.28732",
+   "arxiv": "https://arxiv.org/abs/2611.28732",
+   "upvotes": 34,
+   "github": "",
+   "summary": "In-context learning (ICL) enables foundation models to perform unseen tasks from context without parameter updates. In robotic manipulation, a human video provides the context that specifies how a task should be performed. However, scaling human-video ICL on world-action models (WAMs) faces two challenges: task-level human-robot pairs are not temporally aligned with robot actions, and standard action losses allow ...",
+   "published": "2026-11-25T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+   "url": "https://huggingface.co/papers/2611.34290",
+   "arxiv": "https://arxiv.org/abs/2611.34290",
+   "upvotes": 29,
+   "github": "https://github.com/ghost233lism/StateWeaver",
+   "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context, while reference updates remain limited. We introduce StateWeaver, which combines Active States and Hierarchical Collaboration to connect ...",
+   "published": "2026-11-25T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Let Vision-Language Models Generate Images through Their Representations",
+   "url": "https://huggingface.co/papers/2611.31237",
+   "arxiv": "https://arxiv.org/abs/2611.31237",
+   "upvotes": 27,
+   "github": "https://github.com/the-jb/integral",
+   "summary": "Recent unified multimodal models aim to combine visual understanding and generation within a single model, yet effectively integrating the two capabilities remains challenging. Leveraging pretrained vision-language models offers a way to build on already learned multimodal knowledge, but making this knowledge effectively accessible to visual generation remains nontrivial. We find that a central challenge lies in the ...",
+   "published": "2026-11-23T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+   "url": "https://huggingface.co/papers/2611.34852",
+   "arxiv": "https://arxiv.org/abs/2611.34852",
+   "upvotes": 26,
+   "github": "https://github.com/ZJU-REAL/DRBenchPro",
+   "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores them. We introduce DRBench Pro, a benchmark that makes structured knowledge coverage the primary ...",
+   "published": "2026-11-25T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+   "url": "https://huggingface.co/papers/2611.34693",
+   "arxiv": "https://arxiv.org/abs/2611.34693",
+   "upvotes": 24,
+   "github": "https://github.com/showlab/ShowNow",
+   "summary": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the response path. We introduce ShowNow, a fine-grained speculative streaming framework that uses computation available during playback to prepare action-conditioned ...",
+   "published": "2026-11-25T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "Coding is solved, now what do we do? | Simon Willison",
+   "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+   "published": "2026-11-29T13:31:32Z",
+   "summary": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+   "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+   "published": "2026-11-28T21:00:32Z",
+   "summary": "Community Wisdom 307",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  }
+ ],
+ "hn": [
+  {
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "discussion": "https://news.ycombinator.com/item?id=50678901",
+   "points": 996,
+   "comments": 388,
+   "published": "2026-11-28T15:55:54Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Google account banned due to Gemini usage?",
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "discussion": "https://news.ycombinator.com/item?id=50687973",
+   "points": 528,
+   "comments": 331,
+   "published": "2026-11-29T14:01:07Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "discussion": "https://news.ycombinator.com/item?id=50686688",
+   "points": 491,
+   "comments": 241,
+   "published": "2026-11-29T10:46:31Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Leaked Rosstat data reveals 500k Russian war dead",
+   "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+   "discussion": "https://news.ycombinator.com/item?id=50682862",
+   "points": 159,
+   "comments": 166,
+   "published": "2026-11-28T22:36:06Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "url": "https://github.com/RiccardoSottini/AffrescoUI",
+   "discussion": "https://news.ycombinator.com/item?id=50677861",
+   "points": 137,
+   "comments": 95,
+   "published": "2026-11-28T14:09:39Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Language Modeling Is Compression [pdf]",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+   "discussion": "https://news.ycombinator.com/item?id=50681474",
+   "points": 114,
+   "comments": 25,
+   "published": "2026-11-28T20:03:12Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+   "url": "https://pequalnp.com/pnp",
+   "discussion": "https://news.ycombinator.com/item?id=50687817",
+   "points": 87,
+   "comments": 81,
+   "published": "2026-11-29T13:43:04Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Perplexity and Cloudflare decision models carry China bias",
+   "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+   "discussion": "https://news.ycombinator.com/item?id=50688934",
+   "points": 86,
+   "comments": 66,
+   "published": "2026-11-29T15:38:02Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+   "url": "https://github.com/Zabaca/peat",
+   "discussion": "https://news.ycombinator.com/item?id=50682897",
+   "points": 85,
+   "comments": 14,
+   "published": "2026-11-28T22:39:20Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Google DeepMind",
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
