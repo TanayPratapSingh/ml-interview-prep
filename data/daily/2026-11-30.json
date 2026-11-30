@@ -1,0 +1,534 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T23:27:38Z",
+ "counts": {
+  "jobs_open": 848,
+  "jobs_new": 7,
+  "papers": 10,
+  "posts": 21,
+  "hn": 10,
+  "reddit": 0,
+  "videos": 0,
+  "interview_intel": 0,
+  "errors": 9
+ },
+ "jobs_new": [
+  {
+   "id": "greenhouse:datadog:8288916",
+   "company": "Datadog",
+   "title": "Research Science Intern (PhD)",
+   "location": "New York, New York, USA",
+   "remote": false,
+   "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+   "apply_url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+   "posted": "2026-11-30",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "greenhouse",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "ashby:hud:cec34363-8f4f-439f-9b1e-663cec3ac23f",
+   "company": "HUD",
+   "title": "Research Engineer, Simulation",
+   "location": "San Francisco",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/hud/cec34363-8f4f-439f-9b1e-663cec3ac23f",
+   "apply_url": "https://jobs.ashbyhq.com/hud/cec34363-8f4f-439f-9b1e-663cec3ac23f/application",
+   "posted": "2026-11-30",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "application-log",
+   "source": "ashby",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "lever:runlaminar:0d13583e-c044-4c18-9d47-865781de30a7",
+   "company": "Laminar",
+   "title": "Data Scientist - Technical Customer Success Team",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://jobs.lever.co/runlaminar/0d13583e-c044-4c18-9d47-865781de30a7",
+   "apply_url": "https://jobs.lever.co/runlaminar/0d13583e-c044-4c18-9d47-865781de30a7/apply",
+   "posted": "2026-11-30",
+   "comp": "70000 to 95000 USD",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "application-log",
+   "source": "lever",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "ashby:abridge:bc0ae33d-ed6e-406a-ad22-b9aa5c6e7fca",
+   "company": "Abridge",
+   "title": "Member of Technical Staff, Machine Learning Agent Platform",
+   "location": "SF Office; NYC Office",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/Abridge/bc0ae33d-ed6e-406a-ad22-b9aa5c6e7fca",
+   "apply_url": "https://jobs.ashbyhq.com/Abridge/bc0ae33d-ed6e-406a-ad22-b9aa5c6e7fca/application",
+   "posted": "2026-11-30",
+   "comp": "$221K to $260K",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "ai-startup",
+   "source": "ashby",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "ashby:abridge:51aee462-8530-4d65-b700-e41e5b14b8af",
+   "company": "Abridge",
+   "title": "Member of Technical Staff, Machine Learning Evaluation Platform",
+   "location": "SF Office; NYC Office",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/Abridge/51aee462-8530-4d65-b700-e41e5b14b8af",
+   "apply_url": "https://jobs.ashbyhq.com/Abridge/51aee462-8530-4d65-b700-e41e5b14b8af/application",
+   "posted": "2026-11-30",
+   "comp": "$221K to $260K",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "ai-startup",
+   "source": "ashby",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "greenhouse:togetherai:5311304007",
+   "company": "Together AI",
+   "title": "Technical Support Engineer (Inference)",
+   "location": "New York, NY",
+   "remote": false,
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5311304007",
+   "apply_url": "https://job-boards.greenhouse.io/togetherai/jobs/5311304007",
+   "posted": "2026-11-30",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "ai-startup",
+   "source": "greenhouse",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "greenhouse:togetherai:5309022007",
+   "company": "Together AI",
+   "title": "GTM Data Analytics Engineer",
+   "location": "San Francisco",
+   "remote": false,
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5309022007",
+   "apply_url": "https://job-boards.greenhouse.io/togetherai/jobs/5309022007",
+   "posted": "2026-11-29",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "ai-startup",
+   "source": "greenhouse",
+   "first_seen": "2026-11-30"
+  }
+ ],
+ "papers": [
+  {
+   "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+   "url": "https://huggingface.co/papers/2611.35081",
+   "arxiv": "https://arxiv.org/abs/2611.35081",
+   "upvotes": 105,
+   "github": "https://github.com/GarlicBa/EponaX",
+   "summary": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving ...",
+   "published": "2026-11-25T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+   "url": "https://huggingface.co/papers/2611.24578",
+   "arxiv": "https://arxiv.org/abs/2611.24578",
+   "upvotes": 85,
+   "github": "https://github.com/beita6969/BaseRSI",
+   "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new ...",
+   "published": "2026-11-18T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+   "url": "https://huggingface.co/papers/2611.36088",
+   "arxiv": "https://arxiv.org/abs/2611.36088",
+   "upvotes": 57,
+   "github": "https://github.com/NJU-LINK/LongWM-Bench",
+   "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and ...",
+   "published": "2026-11-26T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+   "url": "https://huggingface.co/papers/2611.32172",
+   "arxiv": "https://arxiv.org/abs/2611.32172",
+   "upvotes": 50,
+   "github": "https://github.com/MediaStorm-Tech/MediaStormBench",
+   "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light ...",
+   "published": "2026-11-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+   "url": "https://huggingface.co/papers/2611.37375",
+   "arxiv": "https://arxiv.org/abs/2611.37375",
+   "upvotes": 45,
+   "github": "https://github.com/LightDecision/lightdecision-1",
+   "summary": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary ...",
+   "published": "2026-11-27T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2611.34703",
+   "arxiv": "https://arxiv.org/abs/2611.34703",
+   "upvotes": 39,
+   "github": "https://github.com/LiberCoders/Maco-RL",
+   "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To ...",
+   "published": "2026-11-26T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+   "url": "https://huggingface.co/papers/2611.36826",
+   "arxiv": "https://arxiv.org/abs/2611.36826",
+   "upvotes": 30,
+   "github": "",
+   "summary": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover a counterintuitive ...",
+   "published": "2026-11-27T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+   "url": "https://huggingface.co/papers/2611.34043",
+   "arxiv": "https://arxiv.org/abs/2611.34043",
+   "upvotes": 29,
+   "github": "",
+   "summary": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assisted practice into autonomous control. During wake, GPTDAgger monitors disagreement among actions ...",
+   "published": "2026-11-25T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+   "url": "https://huggingface.co/papers/2611.34646",
+   "arxiv": "https://arxiv.org/abs/2611.34646",
+   "upvotes": 26,
+   "github": "https://github.com/TokenWave-AI/REE",
+   "summary": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over established scientific methods. We introduce REE (Research Entrance Exam), a benchmark that tests AI agents ...",
+   "published": "2026-11-25T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+   "url": "https://huggingface.co/papers/2611.36564",
+   "arxiv": "https://arxiv.org/abs/2611.36564",
+   "upvotes": 25,
+   "github": "https://github.com/WeichenFan/LEAP",
+   "summary": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP ...",
+   "published": "2026-11-26T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "published": "2026-11-30T22:15:02Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+   "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+   "published": "2026-11-30T22:02:40Z",
+   "summary": "November 30, 2026 , What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "Bringing climate risk into focus with GenFocal",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "published": "2026-11-30T19:25:53Z",
+   "summary": "Climate & Sustainability",
+   "source": "Google Research",
+   "topic": "research"
+  },
+  {
+   "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware , Viren Jain, Google Research",
+   "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+   "published": "2026-11-30T18:51:36Z",
+   "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model",
+   "url": "https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/",
+   "published": "2026-11-30T18:30:00Z",
+   "summary": "Across three synthetic worlds, the same 40-neuron absolute-value network grouped related features below chance, at chance, or at 2.2 times chance. The post Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic",
+   "url": "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/",
+   "published": "2026-11-30T17:17:44Z",
+   "summary": "After SARIMAX systematically overpredicted traffic and LightGBM corrections offered little improvement, TimesFM 2.5 and Chronos-2 outperformed the weekday baseline. The post Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic appeared first on Towards Data ...",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+   "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+   "published": "2026-11-30T17:01:05Z",
+   "summary": "",
+   "source": "Netflix TechBlog",
+   "topic": "systems"
+  },
+  {
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "published": "2026-11-30T16:17:39Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+   "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+   "published": "2026-11-30T16:02:00Z",
+   "summary": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "published": "2026-11-30T15:10:01Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "url": "https://latent.space/p/canva/",
+   "published": "2026-11-30T15:00:00Z",
+   "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
+   "url": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
+   "published": "2026-11-30T15:00:00Z",
+   "summary": "Data scientist is still one of tech’s most sought-after roles, but the job description of 2026 looks very different from what it did even two years ago. Here’s how to build toward it.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "My recent talks on the state of post-training & open models",
+   "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+   "published": "2026-11-30T14:15:28Z",
+   "summary": "Some things I’ve spent a lot of time on in the last few months.",
+   "source": "Interconnects (Nathan Lambert)",
+   "topic": "post-training"
+  },
+  {
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "published": "2026-11-30T13:56:10Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+   "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+   "published": "2026-11-30T13:04:13Z",
+   "summary": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity",
+   "url": "https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/",
+   "published": "2026-11-30T13:00:00Z",
+   "summary": "Google's SWE-sweep put Neon at 39% in Antigravity and Sol at 8.3% in Codex, and two hands-on builds show how each harness shapes the model. The post GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "5 Useful Python Scripts for Building Your First AI Agent",
+   "url": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
+   "published": "2026-11-30T13:00:00Z",
+   "summary": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "Edge AI in wonderland",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "published": "2026-11-30T11:16:32Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "published": "2026-11-30T08:00:00Z",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "published": "2026-11-30T00:00:00Z",
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "published": "2026-11-30T00:00:00Z",
+   "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "source": "OpenAI",
+   "topic": "research"
+  }
+ ],
+ "hn": [
+  {
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "discussion": "https://news.ycombinator.com/item?id=50698797",
+   "points": 1014,
+   "comments": 343,
+   "published": "2026-11-30T12:09:28Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "discussion": "https://news.ycombinator.com/item?id=50693649",
+   "points": 517,
+   "comments": 190,
+   "published": "2026-11-29T23:39:37Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "url": "https://weights-as-code.pages.dev/",
+   "discussion": "https://news.ycombinator.com/item?id=50699217",
+   "points": 462,
+   "comments": 149,
+   "published": "2026-11-30T13:00:19Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "discussion": "https://news.ycombinator.com/item?id=50694304",
+   "points": 278,
+   "comments": 234,
+   "published": "2026-11-30T00:53:27Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "CrowdGPT to A Collaboratively Trained AI",
+   "url": "https://www.crowdgpt.net/",
+   "discussion": "https://news.ycombinator.com/item?id=50705136",
+   "points": 232,
+   "comments": 89,
+   "published": "2026-11-30T19:48:01Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI is now smarter than me",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "discussion": "https://news.ycombinator.com/item?id=50699176",
+   "points": 183,
+   "comments": 198,
+   "published": "2026-11-30T12:56:40Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+   "discussion": "https://news.ycombinator.com/item?id=50703563",
+   "points": 166,
+   "comments": 147,
+   "published": "2026-11-30T18:11:45Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "A Visual Guide to Agent Harnesses",
+   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "discussion": "https://news.ycombinator.com/item?id=50702171",
+   "points": 130,
+   "comments": 19,
+   "published": "2026-11-30T16:45:17Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Looped Models are Fast Multi-Token Predictors",
+   "url": "https://arxiv.org/abs/2611.33896",
+   "discussion": "https://news.ycombinator.com/item?id=50694426",
+   "points": 128,
+   "comments": 18,
+   "published": "2026-11-30T01:08:47Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+   "url": "https://github.com/0xSufi/fieldforge",
+   "discussion": "https://news.ycombinator.com/item?id=50698780",
+   "points": 93,
+   "comments": 14,
+   "published": "2026-11-30T12:05:44Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Google DeepMind",
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
