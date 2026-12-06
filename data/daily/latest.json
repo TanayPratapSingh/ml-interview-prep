@@ -1,169 +1,24 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-05T18:49:10Z",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T18:45:59Z",
  "counts": {
-  "jobs_open": 875,
-  "jobs_new": 9,
+  "jobs_open": 872,
+  "jobs_new": 0,
   "papers": 10,
-  "posts": 11,
-  "hn": 9,
+  "posts": 4,
+  "hn": 15,
   "reddit": 0,
   "videos": 0,
   "interview_intel": 0,
-  "errors": 9
+  "errors": 8
  },
- "jobs_new": [
-  {
-   "id": "simplify:5bfc3421-735c-42d1-9c2c-94e55f019107",
-   "company": "Abaka AI",
-   "title": "Researcher - AI for Science",
-   "location": "Mountain View, CA",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/abaka.ai/b98c5e70-8dc8-4879-8400-08f629b107c5/application?embed=true",
-   "apply_url": "https://jobs.ashbyhq.com/abaka.ai/b98c5e70-8dc8-4879-8400-08f629b107c5/application?embed=true",
-   "posted": "2026-12-05",
-   "comp": "",
-   "early_career": true,
-   "sponsorship": "not_stated",
-   "group": "new-grad-list",
-   "source": "simplify",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "simplify:54aef459-d701-4023-bc0e-76ae00aee635",
-   "company": "Abaka AI",
-   "title": "Researcher - Coding and Agents",
-   "location": "Mountain View, CA",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/abaka.ai/c14c69bb-f460-48fe-aeae-e30795059ec1/application?embed=true",
-   "apply_url": "https://jobs.ashbyhq.com/abaka.ai/c14c69bb-f460-48fe-aeae-e30795059ec1/application?embed=true",
-   "posted": "2026-12-05",
-   "comp": "",
-   "early_career": true,
-   "sponsorship": "not_stated",
-   "group": "new-grad-list",
-   "source": "simplify",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "simplify:1a04f47b-5a75-4605-b380-2b6bd83744b5",
-   "company": "Abaka AI",
-   "title": "Researcher - Multimodal",
-   "location": "Mountain View, CA",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df/application?embed=true",
-   "apply_url": "https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df/application?embed=true",
-   "posted": "2026-12-05",
-   "comp": "",
-   "early_career": true,
-   "sponsorship": "not_stated",
-   "group": "new-grad-list",
-   "source": "simplify",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "simplify:6928373d-a803-4768-8002-eccfe408b430",
-   "company": "Invesco",
-   "title": "Early Career Analyst - Real Estate - Data Science",
-   "location": "Dallas, TX",
-   "remote": false,
-   "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2",
-   "apply_url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2",
-   "posted": "2026-12-04",
-   "comp": "",
-   "early_career": true,
-   "sponsorship": "not_stated",
-   "group": "new-grad-list",
-   "source": "simplify",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "simplify:8b26914b-b550-4115-ab08-b1eb46a84c0e",
-   "company": "Invesco",
-   "title": "Early Career Analyst - Real Estate - Data Science",
-   "location": "Dallas, TX",
-   "remote": false,
-   "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1",
-   "apply_url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1",
-   "posted": "2026-12-04",
-   "comp": "",
-   "early_career": true,
-   "sponsorship": "not_stated",
-   "group": "new-grad-list",
-   "source": "simplify",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "simplify:87edc6d3-fb9e-4a43-a841-07c12a18b721",
-   "company": "Spade",
-   "title": "Data QA Specialist",
-   "location": "Remote in USA",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/spade/e8b20c19-e6c5-458f-a6a7-1d40878768cf/application?embed=true",
-   "apply_url": "https://jobs.ashbyhq.com/spade/e8b20c19-e6c5-458f-a6a7-1d40878768cf/application?embed=true",
-   "posted": "2026-12-03",
-   "comp": "",
-   "early_career": true,
-   "sponsorship": "not_stated",
-   "group": "new-grad-list",
-   "source": "simplify",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "ashby:Preference-Model:07bb70fd-6851-4991-9f09-266a4eb44fa4",
-   "company": "Preference Model",
-   "title": "Research Fellow, Alignment & Safety",
-   "location": "San Francisco",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4",
-   "apply_url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application",
-   "posted": "2026-12-05",
-   "comp": "$15.4K per month",
-   "early_career": true,
-   "sponsorship": "no_sponsorship",
-   "group": "application-log",
-   "source": "ashby",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "ashby:distyl:276721f0-332e-4017-8298-9cd07b1de4d1",
-   "company": "Distyl",
-   "title": "AI Infrastructure Engineer",
-   "location": "San Francisco; New York",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/Distyl/276721f0-332e-4017-8298-9cd07b1de4d1",
-   "apply_url": "https://jobs.ashbyhq.com/Distyl/276721f0-332e-4017-8298-9cd07b1de4d1/application",
-   "posted": "2026-12-04",
-   "comp": "",
-   "early_career": false,
-   "sponsorship": "not_stated",
-   "group": "application-log",
-   "source": "ashby",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "greenhouse:anthropic:5498587008",
-   "company": "Anthropic",
-   "title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
-   "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-   "remote": false,
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
-   "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
-   "posted": "2026-12-04",
-   "comp": "",
-   "early_career": false,
-   "sponsorship": "sponsors",
-   "group": "larger",
-   "source": "greenhouse",
-   "first_seen": "2026-12-05"
-  }
- ],
+ "jobs_new": [],
  "papers": [
   {
    "title": "Agentic Geometric Perception",
    "url": "https://huggingface.co/papers/2612.06322",
    "arxiv": "https://arxiv.org/abs/2612.06322",
-   "upvotes": 77,
+   "upvotes": 80,
    "github": "",
    "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning ...",
    "published": "2026-12-03T00:00:00Z",
@@ -173,7 +28,7 @@
    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
    "url": "https://huggingface.co/papers/2612.05524",
    "arxiv": "https://arxiv.org/abs/2612.05524",
-   "upvotes": 48,
+   "upvotes": 50,
    "github": "",
    "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address ...",
    "published": "2026-12-03T00:00:00Z",
@@ -183,7 +38,7 @@
    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
    "url": "https://huggingface.co/papers/2612.05163",
    "arxiv": "https://arxiv.org/abs/2612.05163",
-   "upvotes": 39,
+   "upvotes": 42,
    "github": "",
    "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment ...",
    "published": "2026-12-03T00:00:00Z",
@@ -193,7 +48,7 @@
    "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
    "url": "https://huggingface.co/papers/2612.06137",
    "arxiv": "https://arxiv.org/abs/2612.06137",
-   "upvotes": 37,
+   "upvotes": 39,
    "github": "",
    "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A ...",
    "published": "2026-12-03T00:00:00Z",
@@ -203,10 +58,20 @@
    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
    "url": "https://huggingface.co/papers/2612.06310",
    "arxiv": "https://arxiv.org/abs/2612.06310",
-   "upvotes": 32,
+   "upvotes": 35,
    "github": "",
    "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In ...",
    "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2611.40817",
+   "arxiv": "https://arxiv.org/abs/2611.40817",
+   "upvotes": 23,
+   "github": "https://github.com/Skywalker-yqz/CodingDINO",
+   "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code ...",
+   "published": "2026-11-30T00:00:00Z",
    "source": "Hugging Face Daily Papers"
   },
   {
@@ -220,13 +85,13 @@
    "source": "Hugging Face Daily Papers"
   },
   {
-   "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
-   "url": "https://huggingface.co/papers/2611.40817",
-   "arxiv": "https://arxiv.org/abs/2611.40817",
-   "upvotes": 21,
-   "github": "https://github.com/Skywalker-yqz/CodingDINO",
-   "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code ...",
-   "published": "2026-11-30T00:00:00Z",
+   "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+   "url": "https://huggingface.co/papers/2612.05233",
+   "arxiv": "https://arxiv.org/abs/2612.05233",
+   "upvotes": 19,
+   "github": "https://github.com/marco-garosi/CoBe",
+   "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes. A successful upgrade achieves a compatible replacement ...",
+   "published": "2026-12-03T00:00:00Z",
    "source": "Hugging Face Daily Papers"
   },
   {
@@ -236,16 +101,6 @@
    "upvotes": 19,
    "github": "",
    "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the teacher, verify it. However, it treats the draft and the teacher as alternatives, ignoring that an accepted draft can ...",
-   "published": "2026-12-03T00:00:00Z",
-   "source": "Hugging Face Daily Papers"
-  },
-  {
-   "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-   "url": "https://huggingface.co/papers/2612.05233",
-   "arxiv": "https://arxiv.org/abs/2612.05233",
-   "upvotes": 18,
-   "github": "https://github.com/marco-garosi/CoBe",
-   "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes. A successful upgrade achieves a compatible replacement ...",
    "published": "2026-12-03T00:00:00Z",
    "source": "Hugging Face Daily Papers"
   },
@@ -262,174 +117,172 @@
  ],
  "posts": [
   {
-   "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
-   "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
-   "published": "2026-12-05T17:02:08Z",
-   "summary": "Community Wisdom 308",
+   "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+   "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+   "published": "2026-12-06T15:00:00Z",
+   "summary": "Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput. The post Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+   "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+   "published": "2026-12-06T13:31:28Z",
+   "summary": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
    "source": "Lenny's Newsletter",
    "topic": "product"
   },
   {
-   "title": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
-   "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/",
-   "published": "2026-12-05T15:00:00Z",
-   "summary": "An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%. The post Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases appeared first on Towards Data Science .",
+   "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+   "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+   "published": "2026-12-06T13:00:00Z",
+   "summary": "Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable. The post A Practitioner's Guide to 6 Enterprise AI Architecture Patterns appeared first on Towards Data Science .",
    "source": "Towards Data Science",
    "topic": "data-science"
   },
   {
-   "title": "Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line",
-   "url": "https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/",
-   "published": "2026-12-05T13:00:00Z",
-   "summary": "Using a 2026 arXiv paper on infinity-Wasserstein PCA, two sensor batches show mean absolute distance, not just variance, decides the worst-case fit. The post Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line appeared first on Towards Data Science .",
-   "source": "Towards Data Science",
-   "topic": "data-science"
-  },
-  {
-   "title": "12 Python Libraries You Need to Try by Year End",
-   "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
-   "published": "2026-12-05T13:00:00Z",
-   "summary": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list covers 12 of them across data, AI agents, and developer tooling.",
-   "source": "KDnuggets",
-   "topic": "data-science"
-  },
-  {
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "published": "2026-12-05T09:00:00Z",
-   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "source": "OpenAI",
-   "topic": "research"
-  },
-  {
-   "title": "Fantastic ML Discoveries and Where to Find Them",
-   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-   "published": "2026-12-05T09:00:00Z",
-   "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a ...",
-   "source": "BAIR",
-   "topic": "research"
-  },
-  {
-   "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-   "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-   "published": "2026-12-05T02:53:58Z",
-   "summary": "December 4, 2026 , Is this loss?",
+   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+   "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+   "published": "2026-12-06T05:37:01Z",
+   "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
    "source": "Latent Space",
    "topic": "ai-eng"
-  },
-  {
-   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-   "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-   "published": "2026-12-04T19:48:56Z",
-   "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-   "source": "Latent Space",
-   "topic": "ai-eng"
-  },
-  {
-   "title": "BAIR at NeurIPS 2026",
-   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-   "published": "2026-12-04T09:00:00Z",
-   "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6 to 12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9 to 13. BAIR faculty, postdocs and students will be presenting research at various ...",
-   "source": "BAIR",
-   "topic": "research"
-  },
-  {
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "published": "2026-12-04T00:00:00Z",
-   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "source": "OpenAI",
-   "topic": "research"
-  },
-  {
-   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-   "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-   "published": "2026-12-03T09:00:00Z",
-   "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository ...",
-   "source": "BAIR",
-   "topic": "research"
   }
  ],
  "hn": [
   {
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "url": "https://an.dywa.ng/ecc.html",
-   "discussion": "https://news.ycombinator.com/item?id=50762585",
-   "points": 970,
-   "comments": 654,
-   "published": "2026-12-04T16:00:11Z",
+   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "discussion": "https://news.ycombinator.com/item?id=50784883",
+   "points": 486,
+   "comments": 149,
+   "published": "2026-12-06T16:04:41Z",
    "source": "Hacker News"
   },
   {
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "discussion": "https://news.ycombinator.com/item?id=50760520",
-   "points": 610,
-   "comments": 344,
-   "published": "2026-12-04T13:35:38Z",
-   "source": "Hacker News"
-  },
-  {
-   "title": "Claude still falls for old jailbreak exploits",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "discussion": "https://news.ycombinator.com/item?id=50764475",
-   "points": 395,
-   "comments": 234,
-   "published": "2026-12-04T18:03:19Z",
-   "source": "Hacker News"
-  },
-  {
-   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-   "url": "https://andonlabs.com/evals/mmm-bench",
-   "discussion": "https://news.ycombinator.com/item?id=50769052",
-   "points": 244,
-   "comments": 168,
-   "published": "2026-12-05T01:02:50Z",
-   "source": "Hacker News"
-  },
-  {
-   "title": "Measuring model capabilities for pacing the frontier",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-   "discussion": "https://news.ycombinator.com/item?id=50765700",
-   "points": 179,
-   "comments": 92,
-   "published": "2026-12-04T19:32:35Z",
-   "source": "Hacker News"
-  },
-  {
-   "title": "Claude refuses to share information on Dario Amodei's wife",
-   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-   "discussion": "https://news.ycombinator.com/item?id=50773686",
-   "points": 146,
-   "comments": 72,
-   "published": "2026-12-05T14:04:26Z",
-   "source": "Hacker News"
-  },
-  {
-   "title": "C64 3D first person game written in assembly by an LLM",
-   "url": "https://github.com/needlestack/lest-c64",
-   "discussion": "https://news.ycombinator.com/item?id=50765708",
-   "points": 125,
-   "comments": 50,
-   "published": "2026-12-04T19:33:25Z",
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "discussion": "https://news.ycombinator.com/item?id=50779419",
+   "points": 485,
+   "comments": 148,
+   "published": "2026-12-06T00:06:28Z",
    "source": "Hacker News"
   },
   {
    "title": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://mistral.ai/products/vibe/",
    "discussion": "https://news.ycombinator.com/item?id=50774578",
-   "points": 124,
-   "comments": 45,
+   "points": 474,
+   "comments": 161,
    "published": "2026-12-05T15:38:36Z",
    "source": "Hacker News"
   },
   {
-   "title": "Ask HN: What non-AI products are you working on?",
-   "url": "https://news.ycombinator.com/item?id=50760079",
-   "discussion": "https://news.ycombinator.com/item?id=50760079",
+   "title": "Local models are good enough now",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "discussion": "https://news.ycombinator.com/item?id=50783316",
+   "points": 377,
+   "comments": 312,
+   "published": "2026-12-06T12:32:50Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "LLM UI Smells and How to Avoid Them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "discussion": "https://news.ycombinator.com/item?id=50783703",
+   "points": 372,
+   "comments": 173,
+   "published": "2026-12-06T13:36:11Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "discussion": "https://news.ycombinator.com/item?id=50781297",
+   "points": 356,
+   "comments": 110,
+   "published": "2026-12-06T05:37:18Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "discussion": "https://news.ycombinator.com/item?id=50778976",
+   "points": 305,
+   "comments": 116,
+   "published": "2026-12-05T23:13:03Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "discussion": "https://news.ycombinator.com/item?id=50777949",
+   "points": 196,
+   "comments": 86,
+   "published": "2026-12-05T21:20:56Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude refuses to share information on Dario Amodei's wife",
+   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+   "discussion": "https://news.ycombinator.com/item?id=50773686",
+   "points": 160,
+   "comments": 82,
+   "published": "2026-12-05T14:04:26Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "discussion": "https://news.ycombinator.com/item?id=50773867",
+   "points": 148,
+   "comments": 59,
+   "published": "2026-12-05T14:23:49Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "url": "https://ghollbeck.github.io/claude-coke-blog/",
+   "discussion": "https://news.ycombinator.com/item?id=50779417",
+   "points": 122,
+   "comments": 79,
+   "published": "2026-12-06T00:06:27Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+   "url": "https://kidger.site/thoughts/just-know-stuff/",
+   "discussion": "https://news.ycombinator.com/item?id=50773386",
+   "points": 106,
+   "comments": 44,
+   "published": "2026-12-05T13:36:57Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "discussion": "https://news.ycombinator.com/item?id=50780294",
+   "points": 103,
+   "comments": 34,
+   "published": "2026-12-06T02:30:00Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "A growing number of heists target cargoes of kit for data centres",
+   "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+   "discussion": "https://news.ycombinator.com/item?id=50773480",
+   "points": 87,
+   "comments": 30,
+   "published": "2026-12-05T13:46:02Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+   "discussion": "https://news.ycombinator.com/item?id=50774533",
    "points": 82,
-   "comments": 104,
-   "published": "2026-12-04T12:52:27Z",
+   "comments": 12,
+   "published": "2026-12-05T15:34:07Z",
    "source": "Hacker News"
   }
  ],
@@ -448,10 +301,6 @@
   {
    "source": "feed:Import AI",
    "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "feed:Google DeepMind",
-   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "feed:Benn Stancil",

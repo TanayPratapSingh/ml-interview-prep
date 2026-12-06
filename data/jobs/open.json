@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T18:49:10Z",
- "count": 875,
+ "generated_at": "2026-12-06T18:45:59Z",
+ "count": 872,
  "jobs": [
   {
    "id": "greenhouse:scaleai:4735665005",
@@ -1297,22 +1297,6 @@
    "group": "new-grad-list",
    "source": "simplify",
    "first_seen": "2026-11-28"
-  },
-  {
-   "id": "simplify:0b03f09e-f8ed-4344-8984-f9e750cc2440",
-   "company": "Microsoft",
-   "title": "Software Engineer-Securing AI",
-   "location": "Redmond, WA",
-   "remote": false,
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
-   "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
-   "posted": "2026-11-24",
-   "comp": "",
-   "early_career": true,
-   "sponsorship": "not_stated",
-   "group": "new-grad-list",
-   "source": "simplify",
-   "first_seen": "2026-11-24"
   },
   {
    "id": "simplify:96d5032c-7603-4116-af57-e676879a678e",
@@ -2931,38 +2915,6 @@
    "first_seen": "2026-11-10"
   },
   {
-   "id": "simplify:85aaae64-e026-46d9-aeab-35b8a7fc44f6",
-   "company": "neurohire.ai",
-   "title": "Data Scientist",
-   "location": "Remote in USA",
-   "remote": true,
-   "url": "https://apply.workable.com/neurohire-dot-a-i/j/FC707275E0/apply",
-   "apply_url": "https://apply.workable.com/neurohire-dot-a-i/j/FC707275E0/apply",
-   "posted": "2026-11-06",
-   "comp": "",
-   "early_career": true,
-   "sponsorship": "not_stated",
-   "group": "new-grad-list",
-   "source": "simplify",
-   "first_seen": "2026-11-06"
-  },
-  {
-   "id": "simplify:9dbbe19a-26fd-4d0c-a2e4-986faf8acec2",
-   "company": "University of Chicago",
-   "title": "Research Professional",
-   "location": "Chicago, IL",
-   "remote": false,
-   "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Professional_JR35802",
-   "apply_url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Professional_JR35802",
-   "posted": "2026-11-06",
-   "comp": "",
-   "early_career": true,
-   "sponsorship": "not_stated",
-   "group": "new-grad-list",
-   "source": "simplify",
-   "first_seen": "2026-11-07"
-  },
-  {
    "id": "simplify:e1bbc0a6-ec75-452e-ad67-008b6abeeca0",
    "company": "The Brattle Group",
    "title": "Data and AI Engineer",
@@ -2970,22 +2922,6 @@
    "remote": false,
    "url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4751955005",
    "apply_url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4751955005",
-   "posted": "2026-11-06",
-   "comp": "",
-   "early_career": true,
-   "sponsorship": "not_stated",
-   "group": "new-grad-list",
-   "source": "simplify",
-   "first_seen": "2026-11-07"
-  },
-  {
-   "id": "simplify:e06ce064-9d86-4f58-b56f-ee37007bc4fa",
-   "company": "Orbital",
-   "title": "AI Ops Engineer - GTM",
-   "location": "NYC",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/orbital/c611ac8a-86f8-4962-b4dd-0832bc352c4f/application?embed=true",
-   "apply_url": "https://jobs.ashbyhq.com/orbital/c611ac8a-86f8-4962-b4dd-0832bc352c4f/application?embed=true",
    "posted": "2026-11-06",
    "comp": "",
    "early_career": true,
@@ -13474,6 +13410,22 @@
    "early_career": false,
    "sponsorship": "citizens_only",
    "group": "application-log",
+   "source": "ashby",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "ashby:mercor:35e1923b-3c1c-4bb4-94d6-ef3a529ef871",
+   "company": "Mercor",
+   "title": "Member of Technical Staff, Enterprise Evals Platform",
+   "location": "San Francisco",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/mercor/35e1923b-3c1c-4bb4-94d6-ef3a529ef871",
+   "apply_url": "https://jobs.ashbyhq.com/mercor/35e1923b-3c1c-4bb4-94d6-ef3a529ef871/application",
+   "posted": "2026-12-05",
+   "comp": "$220K to $425K • Offers Equity",
+   "early_career": false,
+   "sponsorship": "citizens_only",
+   "group": "ai-startup",
    "source": "ashby",
    "first_seen": "2026-10-14"
   },

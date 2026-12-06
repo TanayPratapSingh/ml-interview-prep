@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T18:45:59Z",
+ "counts": {
+  "jobs_open": 872,
+  "jobs_new": 0,
+  "papers": 10,
+  "posts": 4,
+  "hn": 15,
+  "reddit": 0,
+  "videos": 0,
+  "interview_intel": 0,
+  "errors": 8
+ },
+ "jobs_new": [],
+ "papers": [
+  {
+   "title": "Agentic Geometric Perception",
+   "url": "https://huggingface.co/papers/2612.06322",
+   "arxiv": "https://arxiv.org/abs/2612.06322",
+   "upvotes": 80,
+   "github": "",
+   "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning ...",
+   "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+   "url": "https://huggingface.co/papers/2612.05524",
+   "arxiv": "https://arxiv.org/abs/2612.05524",
+   "upvotes": 50,
+   "github": "",
+   "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address ...",
+   "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+   "url": "https://huggingface.co/papers/2612.05163",
+   "arxiv": "https://arxiv.org/abs/2612.05163",
+   "upvotes": 42,
+   "github": "",
+   "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment ...",
+   "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+   "url": "https://huggingface.co/papers/2612.06137",
+   "arxiv": "https://arxiv.org/abs/2612.06137",
+   "upvotes": 39,
+   "github": "",
+   "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A ...",
+   "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+   "url": "https://huggingface.co/papers/2612.06310",
+   "arxiv": "https://arxiv.org/abs/2612.06310",
+   "upvotes": 35,
+   "github": "",
+   "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In ...",
+   "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2611.40817",
+   "arxiv": "https://arxiv.org/abs/2611.40817",
+   "upvotes": 23,
+   "github": "https://github.com/Skywalker-yqz/CodingDINO",
+   "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code ...",
+   "published": "2026-11-30T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+   "url": "https://huggingface.co/papers/2612.05986",
+   "arxiv": "https://arxiv.org/abs/2612.05986",
+   "upvotes": 23,
+   "github": "",
+   "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with ...",
+   "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+   "url": "https://huggingface.co/papers/2612.05233",
+   "arxiv": "https://arxiv.org/abs/2612.05233",
+   "upvotes": 19,
+   "github": "https://github.com/marco-garosi/CoBe",
+   "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes. A successful upgrade achieves a compatible replacement ...",
+   "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+   "url": "https://huggingface.co/papers/2612.05210",
+   "arxiv": "https://arxiv.org/abs/2612.05210",
+   "upvotes": 19,
+   "github": "",
+   "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the teacher, verify it. However, it treats the draft and the teacher as alternatives, ignoring that an accepted draft can ...",
+   "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+   "url": "https://huggingface.co/papers/2612.05501",
+   "arxiv": "https://arxiv.org/abs/2612.05501",
+   "upvotes": 15,
+   "github": "https://github.com/RadGB/RadGB",
+   "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor. In poor visibility, the camera carries too little of the scene to specify a safety-critical event such as ...",
+   "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+   "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+   "published": "2026-12-06T15:00:00Z",
+   "summary": "Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput. The post Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+   "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+   "published": "2026-12-06T13:31:28Z",
+   "summary": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+   "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+   "published": "2026-12-06T13:00:00Z",
+   "summary": "Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable. The post A Practitioner's Guide to 6 Enterprise AI Architecture Patterns appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+   "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+   "published": "2026-12-06T05:37:01Z",
+   "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  }
+ ],
+ "hn": [
+  {
+   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "discussion": "https://news.ycombinator.com/item?id=50784883",
+   "points": 486,
+   "comments": 149,
+   "published": "2026-12-06T16:04:41Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "discussion": "https://news.ycombinator.com/item?id=50779419",
+   "points": 485,
+   "comments": 148,
+   "published": "2026-12-06T00:06:28Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "discussion": "https://news.ycombinator.com/item?id=50774578",
+   "points": 474,
+   "comments": 161,
+   "published": "2026-12-05T15:38:36Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Local models are good enough now",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "discussion": "https://news.ycombinator.com/item?id=50783316",
+   "points": 377,
+   "comments": 312,
+   "published": "2026-12-06T12:32:50Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "LLM UI Smells and How to Avoid Them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "discussion": "https://news.ycombinator.com/item?id=50783703",
+   "points": 372,
+   "comments": 173,
+   "published": "2026-12-06T13:36:11Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "discussion": "https://news.ycombinator.com/item?id=50781297",
+   "points": 356,
+   "comments": 110,
+   "published": "2026-12-06T05:37:18Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "discussion": "https://news.ycombinator.com/item?id=50778976",
+   "points": 305,
+   "comments": 116,
+   "published": "2026-12-05T23:13:03Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "discussion": "https://news.ycombinator.com/item?id=50777949",
+   "points": 196,
+   "comments": 86,
+   "published": "2026-12-05T21:20:56Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude refuses to share information on Dario Amodei's wife",
+   "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+   "discussion": "https://news.ycombinator.com/item?id=50773686",
+   "points": 160,
+   "comments": 82,
+   "published": "2026-12-05T14:04:26Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "discussion": "https://news.ycombinator.com/item?id=50773867",
+   "points": 148,
+   "comments": 59,
+   "published": "2026-12-05T14:23:49Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "url": "https://ghollbeck.github.io/claude-coke-blog/",
+   "discussion": "https://news.ycombinator.com/item?id=50779417",
+   "points": 122,
+   "comments": 79,
+   "published": "2026-12-06T00:06:27Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+   "url": "https://kidger.site/thoughts/just-know-stuff/",
+   "discussion": "https://news.ycombinator.com/item?id=50773386",
+   "points": 106,
+   "comments": 44,
+   "published": "2026-12-05T13:36:57Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "discussion": "https://news.ycombinator.com/item?id=50780294",
+   "points": 103,
+   "comments": 34,
+   "published": "2026-12-06T02:30:00Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "A growing number of heists target cargoes of kit for data centres",
+   "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+   "discussion": "https://news.ycombinator.com/item?id=50773480",
+   "points": 87,
+   "comments": 30,
+   "published": "2026-12-05T13:46:02Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+   "discussion": "https://news.ycombinator.com/item?id=50774533",
+   "points": 82,
+   "comments": 12,
+   "published": "2026-12-05T15:34:07Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
