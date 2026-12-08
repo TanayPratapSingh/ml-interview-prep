@@ -1,0 +1,647 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T21:58:08Z",
+ "counts": {
+  "jobs_open": 870,
+  "jobs_new": 19,
+  "papers": 10,
+  "posts": 15,
+  "hn": 7,
+  "reddit": 0,
+  "videos": 0,
+  "interview_intel": 0,
+  "errors": 8
+ },
+ "jobs_new": [
+  {
+   "id": "simplify:1c479c8e-9cf4-4390-9d05-181cacd5bc01",
+   "company": "Weekday AI",
+   "title": "Generalist",
+   "location": "Remote in USA",
+   "remote": true,
+   "url": "https://apply.workable.com/weekday-1/j/47790038EA/apply",
+   "apply_url": "https://apply.workable.com/weekday-1/j/47790038EA/apply",
+   "posted": "2026-12-08",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:cef21a03-a5d0-4f38-9956-a0132356089d",
+   "company": "Silna Health",
+   "title": "AI Deployment Analyst",
+   "location": "NYC",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11/application?embed=true",
+   "apply_url": "https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11/application?embed=true",
+   "posted": "2026-12-08",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:38419c13-dd3d-40ef-805a-fcf465f90867",
+   "company": "Harvard University",
+   "title": "Data Analyst",
+   "location": "Cambridge, MA",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017306026",
+   "apply_url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017306026",
+   "posted": "2026-12-08",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:2b485fda-24ff-4937-8490-b1731b830d27",
+   "company": "PNC Financial Services",
+   "title": "Data Modeling and Analytics Development Program Analyst/Associate",
+   "location": "Tysons, VA; Pittsburgh, PA; East Brunswick, NJ",
+   "remote": false,
+   "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Development-Program-Analyst-Associate_R243874",
+   "apply_url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Development-Program-Analyst-Associate_R243874",
+   "posted": "2026-12-08",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:57f48db6-2a88-4819-a0bc-f9b3155bf926",
+   "company": "General Dynamics Mission Systems",
+   "title": "Operations Analyst",
+   "location": "Pittsburgh, PA",
+   "remote": false,
+   "url": "https://careers-gdms.icims.com/jobs/87050/job?mobile=true&needsRedirect=false",
+   "apply_url": "https://careers-gdms.icims.com/jobs/87050/job?mobile=true&needsRedirect=false",
+   "posted": "2026-12-08",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:1f5d85a5-73a4-4681-a032-d86420cf4482",
+   "company": "Finastra",
+   "title": "Associate AI Engineer",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "url": "https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595",
+   "apply_url": "https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595",
+   "posted": "2026-12-08",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:44d70b0a-7b5a-4640-94eb-d96e7d3a7769",
+   "company": "Thorlabs",
+   "title": "Analytics Engineer 1",
+   "location": "Lafayette, CO; Newton, NJ",
+   "remote": false,
+   "url": "https://apply.workable.com/thorlabs/j/40BC2A67B2/apply",
+   "apply_url": "https://apply.workable.com/thorlabs/j/40BC2A67B2/apply",
+   "posted": "2026-12-08",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:4c2462fa-dc88-42b7-be7c-6c50a604e632",
+   "company": "AstraZeneca",
+   "title": "Research and Development Graduate Programme - R&D - Data Sciences & AI",
+   "location": "Cambridge, MA",
+   "remote": false,
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958",
+   "apply_url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958",
+   "posted": "2026-12-07",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:cf4cba73-7c46-4e33-b2b5-577a767b16c3",
+   "company": "Machina Cognita Technologies",
+   "title": "Junior Machine Learning Engineer",
+   "location": "Carlsbad, CA",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true",
+   "apply_url": "https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true",
+   "posted": "2026-12-07",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:c36a93cb-1d62-4d09-8c75-624edc803b38",
+   "company": "Deluxe",
+   "title": "Associate Data Engineer",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "url": "https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD",
+   "apply_url": "https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD",
+   "posted": "2026-12-07",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:59a886ad-4c32-4aba-aa35-9019241016e9",
+   "company": "Bank of Montreal",
+   "title": "Data Analyst New Grad",
+   "location": "Chicago, IL",
+   "remote": false,
+   "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083-1",
+   "apply_url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083-1",
+   "posted": "2026-12-07",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:dc58ecd6-e024-4669-9fec-a535ada6354c",
+   "company": "Bank of Montreal",
+   "title": "Business and Process Analyst New Grad",
+   "location": "Chicago, IL",
+   "remote": false,
+   "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032810-1",
+   "apply_url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032810-1",
+   "posted": "2026-12-07",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:a9d66eae-1508-468a-90ea-7988fdee3dae",
+   "company": "Bank of Montreal",
+   "title": "Business and Process Analyst New Grad",
+   "location": "Chicago, IL",
+   "remote": false,
+   "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032809-1",
+   "apply_url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032809-1",
+   "posted": "2026-12-07",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "simplify:ac19db3e-3d64-4efc-a30b-c416959ae317",
+   "company": "Adobe",
+   "title": "Research Scientist/Engineer",
+   "location": "Seattle, WA",
+   "remote": false,
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582",
+   "apply_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582",
+   "posted": "2026-12-07",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "greenhouse:fivetran:8225825003",
+   "company": "Fivetran",
+   "title": "AI Technical Engineer",
+   "location": "Oakland, California, United States, AMER",
+   "remote": false,
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8225825003",
+   "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8225825003",
+   "posted": "2026-12-08",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "ai-startup",
+   "source": "greenhouse",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "greenhouse:databricks:8931449002",
+   "company": "Databricks",
+   "title": "AI Engineer to Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+   "location": "Maryland; Virginia; Washington, D.C.",
+   "remote": false,
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
+   "posted": "2026-12-08",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "greenhouse",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "ashby:openai:2eb52315-a00b-4322-a3c8-dc722f08f8ad",
+   "company": "OpenAI",
+   "title": "Engineering Leader, Agent Kernel",
+   "location": "San Francisco",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/openai/2eb52315-a00b-4322-a3c8-dc722f08f8ad",
+   "apply_url": "https://jobs.ashbyhq.com/openai/2eb52315-a00b-4322-a3c8-dc722f08f8ad/application",
+   "posted": "2026-12-08",
+   "comp": "$401K to $510K",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "ashby",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "greenhouse:stripe:8464634",
+   "company": "Stripe",
+   "title": "Design Engineer, Design AI",
+   "location": "US / Canada",
+   "remote": false,
+   "url": "https://stripe.com/jobs/search?gh_jid=8464634",
+   "apply_url": "https://stripe.com/jobs/search?gh_jid=8464634",
+   "posted": "2026-12-08",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "greenhouse",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "greenhouse:stripe:8461052",
+   "company": "Stripe",
+   "title": "Market Researcher, Pricing Strategy",
+   "location": "United States",
+   "remote": false,
+   "url": "https://stripe.com/jobs/search?gh_jid=8461052",
+   "apply_url": "https://stripe.com/jobs/search?gh_jid=8461052",
+   "posted": "2026-12-08",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "greenhouse",
+   "first_seen": "2026-12-08"
+  }
+ ],
+ "papers": [
+  {
+   "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+   "url": "https://huggingface.co/papers/2612.05429",
+   "arxiv": "https://arxiv.org/abs/2612.05429",
+   "upvotes": 153,
+   "github": "https://github.com/shengshu-ai/Vidu-S3",
+   "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing ...",
+   "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+   "url": "https://huggingface.co/papers/2612.05701",
+   "arxiv": "https://arxiv.org/abs/2612.05701",
+   "upvotes": 131,
+   "github": "https://github.com/Roban-AI/levels-of-embodied-intelligence",
+   "summary": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later ...",
+   "published": "2026-12-03T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "url": "https://huggingface.co/papers/2612.11222",
+   "arxiv": "https://arxiv.org/abs/2612.11222",
+   "upvotes": 104,
+   "github": "https://github.com/naver-ai/seoul-drive-model",
+   "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the ...",
+   "published": "2026-12-07T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "url": "https://huggingface.co/papers/2612.11533",
+   "arxiv": "https://arxiv.org/abs/2612.11533",
+   "upvotes": 62,
+   "github": "https://github.com/haiquanlu/LoopMax",
+   "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but ...",
+   "published": "2026-12-07T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "ManyUp: Multi-View Any Feature Upsampling",
+   "url": "https://huggingface.co/papers/2612.10935",
+   "arxiv": "https://arxiv.org/abs/2612.10935",
+   "upvotes": 45,
+   "github": "https://github.com/cvlab-kaist/ManyUp",
+   "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly ...",
+   "published": "2026-12-04T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+   "url": "https://huggingface.co/papers/2612.08340",
+   "arxiv": "https://arxiv.org/abs/2612.08340",
+   "upvotes": 38,
+   "github": "https://github.com/actava-ai/verticalexploit",
+   "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce ...",
+   "published": "2026-12-04T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+   "url": "https://huggingface.co/papers/2612.07585",
+   "arxiv": "https://arxiv.org/abs/2612.07585",
+   "upvotes": 35,
+   "github": "https://github.com/AresCheah/UniGaussianGPT",
+   "summary": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and rendering-driven fitting leaves occluded surfaces hollow. We introduce UniGaussianGPT, a unified autoregressive framework that ...",
+   "published": "2026-12-04T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Unified Continuous Diffusion for Multimodal Modeling",
+   "url": "https://huggingface.co/papers/2612.06732",
+   "arxiv": "https://arxiv.org/abs/2612.06732",
+   "upvotes": 32,
+   "github": "",
+   "summary": "Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous diffusion language models have recently made it practical to generate text much like images, by denoising continuous text latents in ...",
+   "published": "2026-12-04T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+   "url": "https://huggingface.co/papers/2612.11007",
+   "arxiv": "https://arxiv.org/abs/2612.11007",
+   "upvotes": 32,
+   "github": "https://github.com/DAGroup-PKU/ReEmbody",
+   "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment data transfer that ...",
+   "published": "2026-12-07T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+   "url": "https://huggingface.co/papers/2612.02290",
+   "arxiv": "https://arxiv.org/abs/2612.02290",
+   "upvotes": 30,
+   "github": "https://github.com/CognitiveAISystems/GigaEvo-Robotics",
+   "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to ...",
+   "published": "2026-12-07T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "published": "2026-12-08T20:06:21Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "published": "2026-12-08T18:00:00Z",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "⚡️ The State of Agentic Commerce , Jan Čurn, CEO of Apify",
+   "url": "https://latent.space/p/apify/",
+   "published": "2026-12-08T16:00:00Z",
+   "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+   "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+   "published": "2026-12-08T15:00:50Z",
+   "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+   "url": "https://latent.space/p/time-travel/",
+   "published": "2026-12-08T15:00:00Z",
+   "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "The management training you never got",
+   "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+   "published": "2026-12-08T14:31:17Z",
+   "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "published": "2026-12-08T14:20:38Z",
+   "summary": "",
+   "source": "Google DeepMind",
+   "topic": "research"
+  },
+  {
+   "title": "Federated Learning for Generative AI, Explained",
+   "url": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained/",
+   "published": "2026-12-08T14:00:00Z",
+   "summary": "How LoRA adapters, secure aggregation, and differential privacy let hospitals and banks fine-tune GenAI on data that never leaves their servers. The post Federated Learning for Generative AI, Explained appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+   "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
+   "published": "2026-12-08T13:00:00Z",
+   "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "Build a 7-Grade Shadow Rating Model With Ordinal Logistic Regression",
+   "url": "https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression/",
+   "published": "2026-12-08T12:00:00Z",
+   "summary": "When large corporates rarely default, model the S&P grade: Python code for out-of-time splits, LASSO, and Somers' D, with R equivalents. The post Build a 7-Grade Shadow Rating Model With Ordinal Logistic Regression appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "published": "2026-12-08T08:00:00Z",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "published": "2026-12-08T05:00:00Z",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+   "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+   "published": "2026-12-08T04:26:52Z",
+   "summary": "December 7, 2026 , Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "Post-quantum SSH on the Hub",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "published": "2026-12-08T00:00:00Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 , Fred Parietti, Multiply Labs",
+   "url": "https://latent.space/p/multiply/",
+   "published": "2026-12-07T22:44:03Z",
+   "summary": "“Ferraris should be rare. Cell therapy should not be rare.” , Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  }
+ ],
+ "hn": [
+  {
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "discussion": "https://news.ycombinator.com/item?id=50809071",
+   "points": 531,
+   "comments": 393,
+   "published": "2026-12-08T14:48:53Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "discussion": "https://news.ycombinator.com/item?id=50810899",
+   "points": 206,
+   "comments": 78,
+   "published": "2026-12-08T17:00:16Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "url": "https://zhoujingyu.com/nedo/",
+   "discussion": "https://news.ycombinator.com/item?id=50803387",
+   "points": 166,
+   "comments": 22,
+   "published": "2026-12-08T02:03:23Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Local LLM development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "discussion": "https://news.ycombinator.com/item?id=50806994",
+   "points": 163,
+   "comments": 195,
+   "published": "2026-12-08T11:43:29Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Jeveration: A frozen vision-language model to > 512 px image as one decision",
+   "url": "https://carol-lyh.github.io/Jeveration/",
+   "discussion": "https://news.ycombinator.com/item?id=50805459",
+   "points": 153,
+   "comments": 25,
+   "published": "2026-12-08T07:54:20Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Australia Post hacked, data of 5M customers accessed",
+   "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+   "discussion": "https://news.ycombinator.com/item?id=50809429",
+   "points": 145,
+   "comments": 70,
+   "published": "2026-12-08T15:15:31Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+   "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+   "discussion": "https://news.ycombinator.com/item?id=50798847",
+   "points": 118,
+   "comments": 80,
+   "published": "2026-12-07T18:47:02Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
