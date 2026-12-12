@@ -1,0 +1,730 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T03:28:04Z",
+ "counts": {
+  "jobs_open": 844,
+  "jobs_new": 19,
+  "papers": 10,
+  "posts": 15,
+  "hn": 15,
+  "reddit": 0,
+  "videos": 0,
+  "interview_intel": 1,
+  "errors": 8
+ },
+ "jobs_new": [
+  {
+   "id": "simplify:12032e1c-3156-4630-8e1c-7144a8e74971",
+   "company": "Raptor Maps",
+   "title": "Contract Project Technician",
+   "location": "Boston, MA; Austin, TX; Denver, CO",
+   "remote": false,
+   "url": "https://ats.rippling.com/raptor-maps-inc/jobs/0d13bdef-07cb-437c-874d-4546206a30e9",
+   "apply_url": "https://ats.rippling.com/raptor-maps-inc/jobs/0d13bdef-07cb-437c-874d-4546206a30e9",
+   "posted": "2026-12-12",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:96acdd45-7977-4350-a48d-2f45d986b9c5",
+   "company": "Argonne National Laboratory",
+   "title": "Predoctoral Appointee",
+   "location": "Lemont, IL",
+   "remote": false,
+   "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Predoctoral-Appointee---SI-Analytics-Services_423826",
+   "apply_url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Predoctoral-Appointee---SI-Analytics-Services_423826",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:6f8164fb-e64d-4d4c-88f9-3057d9116be9",
+   "company": "Atoms",
+   "title": "AI Researcher New Grad",
+   "location": "SF; Mountain View, CA",
+   "remote": false,
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980501002",
+   "apply_url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980501002",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:fa70cb0c-6452-4965-b5f4-b30ed1580ebf",
+   "company": "Atoms",
+   "title": "AI Researcher New Grad",
+   "location": "SF; Mountain View, CA",
+   "remote": false,
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980549002",
+   "apply_url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980549002",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:1c7a8903-5b69-4890-b31c-fc260228bd45",
+   "company": "CVS Health",
+   "title": "Data Scientist",
+   "location": "NYC",
+   "remote": false,
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Data-Scientist_R1126578",
+   "apply_url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Data-Scientist_R1126578",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:b3098bc5-c83a-465b-adea-12b980083a88",
+   "company": "Duly Health and Care",
+   "title": "Data Scientist 1",
+   "location": "Downers Grove, IL",
+   "remote": false,
+   "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Scientist-I_JR119988",
+   "apply_url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Scientist-I_JR119988",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:6b33ec3f-1f86-487d-a036-9c0296dd5257",
+   "company": "Duly Health and Care",
+   "title": "Data Engineer 1",
+   "location": "Downers Grove, IL",
+   "remote": false,
+   "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990",
+   "apply_url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:1108c000-13b4-4b4f-ab8a-90218e63f1c7",
+   "company": "Duly Health and Care",
+   "title": "Power BI Analyst 1",
+   "location": "Downers Grove, IL",
+   "remote": false,
+   "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Power-BI-Analyst-I_JR119991",
+   "apply_url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Power-BI-Analyst-I_JR119991",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:d42625ac-cea4-4554-9034-c0f91fd192a8",
+   "company": "ByteDance",
+   "title": "Research Scientist Graduate - AI-Native Database Systems",
+   "location": "San Jose, CA",
+   "remote": false,
+   "url": "https://jobs.bytedance.com/en/position/7709968441256888629/detail",
+   "apply_url": "https://jobs.bytedance.com/en/position/7709968441256888629/detail",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:64a83075-0a3c-4960-8c27-e093fbff1245",
+   "company": "Atoms",
+   "title": "AI Researcher New Grad - PhD",
+   "location": "SF; Mountain View, CA",
+   "remote": false,
+   "url": "https://job-boards.greenhouse.io/atoms/jobs/8980500002",
+   "apply_url": "https://job-boards.greenhouse.io/atoms/jobs/8980500002",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:786b1cb4-bf68-46c3-b332-a0f85caef5ef",
+   "company": "Atoms",
+   "title": "AI Researcher New Grad",
+   "location": "SF; Mountain View, CA",
+   "remote": false,
+   "url": "https://job-boards.greenhouse.io/atoms/jobs/8980548002",
+   "apply_url": "https://job-boards.greenhouse.io/atoms/jobs/8980548002",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:5e3688a7-d595-4980-b3a6-50c68c8f63ff",
+   "company": "Spark the Journey",
+   "title": "Data Assistant - Youth Programs",
+   "location": "Washington, DC",
+   "remote": false,
+   "url": "https://sparkthejourney.bamboohr.com/careers/76/",
+   "apply_url": "https://sparkthejourney.bamboohr.com/careers/76/",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:e9147204-344b-4696-b517-0215fd120fcd",
+   "company": "Trinzic",
+   "title": "Entry-Level Research Engineer - AI/ML Assurance",
+   "location": "Mountain View, CA",
+   "remote": false,
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210",
+   "apply_url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:d32f26d3-d5b3-4f75-9cb2-9e1885d4bdec",
+   "company": "Trinzic",
+   "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
+   "location": "Mountain View, CA",
+   "remote": false,
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1",
+   "apply_url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "simplify:5e01c197-79bc-4372-8601-57dc838bd002",
+   "company": "Moffitt Cancer Center",
+   "title": "Mid Revenue Cycle Reporting Associate",
+   "location": "Remote in USA",
+   "remote": true,
+   "url": "https://moffitt.wd108.myworkdayjobs.com/Moffitt/job/Moffitt-Business-Center/Mid-Revenue-Cycle-Reporting-Associate_R-6590",
+   "apply_url": "https://moffitt.wd108.myworkdayjobs.com/Moffitt/job/Moffitt-Business-Center/Mid-Revenue-Cycle-Reporting-Associate_R-6590",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "hn:50848537",
+   "company": "Location: Abuja, Nigeria Remote: yes Willing to relocate ...",
+   "title": "See post",
+   "location": "",
+   "remote": true,
+   "url": "https://news.ycombinator.com/item?id=50848537",
+   "apply_url": "https://joy-thomas-pm-portfolio.lovable.app",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "hn-who-is-hiring",
+   "source": "hn",
+   "excerpt": "Location: Abuja, Nigeria Remote: yes Willing to relocate: yes Role: Associate or Junior Product Manager Skills: PRDs, user research, SQL, prototyping, AI-assisted work I check line by line Portfolio: https://joy-thomas-pm-portfolio.lovable.app Email: joy@msdigitalskillhub.com.ng One line: I'm proud of building FreshBasket, a grocery delivery app concept, from problem identification to an ...",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "ashby:baseten:ee81ef97-b9b6-480c-ab01-4952150b264e",
+   "company": "Baseten",
+   "title": "Analytics Engineer - GTM",
+   "location": "San Francisco; New York",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/baseten/ee81ef97-b9b6-480c-ab01-4952150b264e",
+   "apply_url": "https://jobs.ashbyhq.com/baseten/ee81ef97-b9b6-480c-ab01-4952150b264e/application",
+   "posted": "2026-12-11",
+   "comp": "$180K to $260K • Offers Equity",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "ai-startup",
+   "source": "ashby",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "ashby:cohere:1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+   "company": "Cohere",
+   "title": "Forward Deployed Engineer, Agentic Platform",
+   "location": "San Francisco; United States",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+   "apply_url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9/application",
+   "posted": "2026-12-11",
+   "comp": "CA$175K to CA$385K • Offers Equity • Multiple Ranges",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "ai-startup",
+   "source": "ashby",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "greenhouse:dropbox:8430037",
+   "company": "Dropbox",
+   "title": "Product Support Representative - DBX Agent Cloud",
+   "location": "Remote - Canada: Select locations; Remote - Mexico City, Mexico; Remote - US: Select locations",
+   "remote": true,
+   "url": "https://jobs.dropbox.com/listing/8430037?gh_jid=8430037",
+   "apply_url": "https://jobs.dropbox.com/listing/8430037?gh_jid=8430037",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "greenhouse",
+   "first_seen": "2026-12-12"
+  }
+ ],
+ "papers": [
+  {
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "url": "https://huggingface.co/papers/2612.17181",
+   "arxiv": "https://arxiv.org/abs/2612.17181",
+   "upvotes": 120,
+   "github": "https://github.com/Halley-Lab/Awesome-3D-Coding",
+   "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared ...",
+   "published": "2026-12-10T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "url": "https://huggingface.co/papers/2612.14777",
+   "arxiv": "https://arxiv.org/abs/2612.14777",
+   "upvotes": 86,
+   "github": "https://github.com/GenuX-Tech/ObjectAnchor",
+   "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each ...",
+   "published": "2026-12-09T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "url": "https://huggingface.co/papers/2612.17246",
+   "arxiv": "https://arxiv.org/abs/2612.17246",
+   "upvotes": 83,
+   "github": "https://github.com/muzishen/Awesome-Latent-Knowledge",
+   "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its ...",
+   "published": "2026-12-10T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "url": "https://huggingface.co/papers/2612.17172",
+   "arxiv": "https://arxiv.org/abs/2612.17172",
+   "upvotes": 49,
+   "github": "",
+   "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial ...",
+   "published": "2026-12-10T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "url": "https://huggingface.co/papers/2612.15631",
+   "arxiv": "https://arxiv.org/abs/2612.15631",
+   "upvotes": 48,
+   "github": "https://github.com/QwenLM/Qwen-SVG",
+   "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different ...",
+   "published": "2026-12-09T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+   "url": "https://huggingface.co/papers/2612.16918",
+   "arxiv": "https://arxiv.org/abs/2612.16918",
+   "upvotes": 35,
+   "github": "https://github.com/Weiyu0726/MiDiVLA",
+   "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across ...",
+   "published": "2026-12-10T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+   "url": "https://huggingface.co/papers/2612.15910",
+   "arxiv": "https://arxiv.org/abs/2612.15910",
+   "upvotes": 35,
+   "github": "",
+   "summary": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local ...",
+   "published": "2026-12-09T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+   "url": "https://huggingface.co/papers/2612.15230",
+   "arxiv": "https://arxiv.org/abs/2612.15230",
+   "upvotes": 33,
+   "github": "",
+   "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure ...",
+   "published": "2026-12-09T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+   "url": "https://huggingface.co/papers/2612.16321",
+   "arxiv": "https://arxiv.org/abs/2612.16321",
+   "upvotes": 31,
+   "github": "",
+   "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and platforms, yet strict latency and cost constraints make hundred-billion-parameter models impractical at ...",
+   "published": "2026-12-10T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+   "url": "https://huggingface.co/papers/2612.17346",
+   "arxiv": "https://arxiv.org/abs/2612.17346",
+   "upvotes": 31,
+   "github": "https://github.com/Hongyang-Du/code_as_pixels",
+   "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or ...",
+   "published": "2026-12-10T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+   "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "published": "2026-12-12T01:57:00Z",
+   "summary": "December 10, 2026 , The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "Building an internal data science agent at Pinterest",
+   "url": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4?source=rss----4c5a5f6279b6---4",
+   "published": "2026-12-11T20:01:01Z",
+   "summary": "",
+   "source": "Pinterest Engineering",
+   "topic": "systems"
+  },
+  {
+   "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+   "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+   "published": "2026-12-11T19:15:38Z",
+   "summary": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00Z",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+   "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+   "published": "2026-12-11T17:01:03Z",
+   "summary": "",
+   "source": "Netflix TechBlog",
+   "topic": "systems"
+  },
+  {
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "published": "2026-12-11T17:00:02Z",
+   "summary": "Health & Bioscience",
+   "source": "Google Research",
+   "topic": "research"
+  },
+  {
+   "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
+   "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
+   "published": "2026-12-11T15:00:00Z",
+   "summary": "We tested how AI handles clear questions and ambiguous business requests.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published": "2026-12-11T14:59:34Z",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "source": "Google DeepMind",
+   "topic": "research"
+  },
+  {
+   "title": "Advice for new people in ML",
+   "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+   "published": "2026-12-11T14:29:50Z",
+   "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+   "source": "Interconnects (Nathan Lambert)",
+   "topic": "post-training"
+  },
+  {
+   "title": "DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested",
+   "url": "https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/",
+   "published": "2026-12-11T14:00:00Z",
+   "summary": "A reproducible PowerShell harness compares the DuckDB-powered Athena preview with Athena v3 on a dedicated 16-DPU reservation across 1,837 Parquet files. The post DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
+   "url": "https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python",
+   "published": "2026-12-11T13:00:00Z",
+   "summary": "Learn how to use Python, MoE Lightup, and OLMoE to explore interactive animations of token routing, expert activation, and batch processing inside large language models.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases",
+   "url": "https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/",
+   "published": "2026-12-11T12:00:00Z",
+   "summary": "Which local model to run depends on memory: Gemma 4 31B IT for quality, MoE models for speed, and PLaMo 3 Translate or Hy-MT2 under 8 GiB. The post I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "published": "2026-12-11T00:00:00Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "published": "2026-12-11T00:00:00Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published": "2026-12-11T00:00:00Z",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "source": "OpenAI",
+   "topic": "research"
+  }
+ ],
+ "hn": [
+  {
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "discussion": "https://news.ycombinator.com/item?id=50857431",
+   "points": 1187,
+   "comments": 674,
+   "published": "2026-12-11T18:57:48Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Is your son an open source AI hacker?",
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "discussion": "https://news.ycombinator.com/item?id=50848787",
+   "points": 1103,
+   "comments": 195,
+   "published": "2026-12-11T05:00:21Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "discussion": "https://news.ycombinator.com/item?id=50847856",
+   "points": 933,
+   "comments": 481,
+   "published": "2026-12-11T02:39:54Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "OpenFace to A permanent archive for open-source AI models",
+   "url": "https://openface.co/",
+   "discussion": "https://news.ycombinator.com/item?id=50850418",
+   "points": 920,
+   "comments": 180,
+   "published": "2026-12-11T08:57:01Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "discussion": "https://news.ycombinator.com/item?id=50847550",
+   "points": 519,
+   "comments": 280,
+   "published": "2026-12-11T01:58:35Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Compromising Global Passport, Visa and Immigration Systems",
+   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "discussion": "https://news.ycombinator.com/item?id=50850084",
+   "points": 481,
+   "comments": 164,
+   "published": "2026-12-11T08:17:03Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "discussion": "https://news.ycombinator.com/item?id=50855390",
+   "points": 369,
+   "comments": 270,
+   "published": "2026-12-11T16:36:22Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "discussion": "https://news.ycombinator.com/item?id=50859326",
+   "points": 276,
+   "comments": 113,
+   "published": "2026-12-11T21:12:51Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Pretraining data can play a large role in misalignment",
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "discussion": "https://news.ycombinator.com/item?id=50847451",
+   "points": 246,
+   "comments": 180,
+   "published": "2026-12-11T01:42:06Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "How to make real pixel art games with AI",
+   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+   "discussion": "https://news.ycombinator.com/item?id=50849320",
+   "points": 241,
+   "comments": 165,
+   "published": "2026-12-11T06:19:26Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Artex: AI autonomous penetration testing system",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "discussion": "https://news.ycombinator.com/item?id=50846892",
+   "points": 199,
+   "comments": 76,
+   "published": "2026-12-11T00:31:36Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "url": "https://arxiv.org/abs/2509.24372",
+   "discussion": "https://news.ycombinator.com/item?id=50855968",
+   "points": 183,
+   "comments": 39,
+   "published": "2026-12-11T17:12:56Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Ask HN: Technical books for learning AI?",
+   "url": "https://news.ycombinator.com/item?id=50854831",
+   "discussion": "https://news.ycombinator.com/item?id=50854831",
+   "points": 137,
+   "comments": 78,
+   "published": "2026-12-11T15:57:15Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "500 papers report randomly generated numbers as data",
+   "url": "https://blacklight.science/posts/papers-report-rng-data/",
+   "discussion": "https://news.ycombinator.com/item?id=50846518",
+   "points": 133,
+   "comments": 33,
+   "published": "2026-12-10T23:54:58Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "discussion": "https://news.ycombinator.com/item?id=50850547",
+   "points": 120,
+   "comments": 107,
+   "published": "2026-12-11T09:13:04Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [],
+ "interview_intel": [
+  {
+   "title": "Compromising Global Passport, Visa and Immigration Systems",
+   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "discussion": "https://news.ycombinator.com/item?id=50850084",
+   "points": 481,
+   "comments": 164,
+   "published": "2026-12-11T08:17:03Z",
+   "source": "Hacker News"
+  }
+ ],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
