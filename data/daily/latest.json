@@ -1,96 +1,105 @@
 {
- "date": "2026-12-13",
- "generated_at": "2026-12-13T02:04:19Z",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T01:59:47Z",
  "counts": {
-  "jobs_open": 838,
-  "jobs_new": 0,
+  "jobs_open": 833,
+  "jobs_new": 1,
   "papers": 0,
-  "posts": 5,
+  "posts": 4,
   "hn": 4,
   "reddit": 0,
   "videos": 0,
   "interview_intel": 0,
-  "errors": 9
+  "errors": 7
  },
- "jobs_new": [],
+ "jobs_new": [
+  {
+   "id": "simplify:d1581ef1-7c94-4a8c-a443-9ed14d3b3953",
+   "company": "Persona AI",
+   "title": "Engineer 1 - Perception",
+   "location": "Houston, TX",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true",
+   "apply_url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true",
+   "posted": "2026-12-13",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-14"
+  }
+ ],
  "papers": [],
  "posts": [
   {
-   "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-   "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-   "published": "2026-12-12T16:54:41Z",
-   "summary": "Community Wisdom 309",
-   "source": "Lenny's Newsletter",
-   "topic": "product"
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "published": "2026-12-13T22:16:51Z",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it ...",
+   "source": "Simon Willison",
+   "topic": "llm"
   },
   {
-   "title": "A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products",
-   "url": "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/",
-   "published": "2026-12-12T13:00:00Z",
-   "summary": "Three ways to forecast a two-day order's 90th percentile, scored with pinball loss on UCI Online Retail data, with Python to rerun the test. The post A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products appeared first on Towards Data Science .",
+   "title": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
+   "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/",
+   "published": "2026-12-13T15:00:00Z",
+   "summary": "Using Turnitin's claimed 1% rate as a given, the simulation gave predictable writers a 69.5% chance of a false flag across 20 essays, versus 3.4% for others. The post I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers appeared first on Towards Data ...",
    "source": "Towards Data Science",
    "topic": "data-science"
   },
   {
-   "title": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code",
-   "url": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
-   "published": "2026-12-12T13:00:00Z",
-   "summary": "I explored the crowded world of agent skills and MCP servers so you don't have to. Here are 10 worth trying.",
-   "source": "KDnuggets",
-   "topic": "data-science"
+   "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+   "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+   "published": "2026-12-13T13:31:59Z",
+   "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
   },
   {
-   "title": "How US and Chinese LLMs Build on Each Other",
-   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-   "published": "2026-12-12T12:21:28Z",
-   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
-   "source": "Sebastian Raschka",
-   "topic": "llm"
-  },
-  {
-   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-   "published": "2026-12-12T04:30:34Z",
-   "summary": "December 11, 2026 , When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-   "source": "Latent Space",
-   "topic": "ai-eng"
+   "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+   "url": "https://eugeneyan.com/speaking/neurips-2026",
+   "published": "2026-12-12T00:00:00Z",
+   "summary": "The nuance behind an aggregated eval score, and where evals go next.",
+   "source": "Eugene Yan",
+   "topic": "systems"
   }
  ],
  "hn": [
   {
-   "title": "Search smuggling: AI rigs its research to prove its point",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "discussion": "https://news.ycombinator.com/item?id=50863065",
-   "points": 705,
-   "comments": 200,
-   "published": "2026-12-12T06:09:21Z",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "discussion": "https://news.ycombinator.com/item?id=50869724",
+   "points": 426,
+   "comments": 143,
+   "published": "2026-12-12T21:18:38Z",
    "source": "Hacker News"
   },
   {
-   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "discussion": "https://news.ycombinator.com/item?id=50859326",
-   "points": 501,
-   "comments": 231,
-   "published": "2026-12-11T21:12:51Z",
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "discussion": "https://news.ycombinator.com/item?id=50879862",
+   "points": 352,
+   "comments": 235,
+   "published": "2026-12-13T19:06:06Z",
    "source": "Hacker News"
   },
   {
-   "title": "Majority of proposed data centres in Texas do not have customers",
-   "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
-   "discussion": "https://news.ycombinator.com/item?id=50864702",
-   "points": 137,
-   "comments": 82,
-   "published": "2026-12-12T11:27:47Z",
-   "source": "Hacker News"
-  },
-  {
-   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-   "url": "https://eraofai.org/",
-   "discussion": "https://news.ycombinator.com/item?id=50861666",
-   "points": 96,
+   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "discussion": "https://news.ycombinator.com/item?id=50876782",
+   "points": 253,
    "comments": 40,
-   "published": "2026-12-12T01:34:36Z",
+   "published": "2026-12-13T14:26:20Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "discussion": "https://news.ycombinator.com/item?id=50879674",
+   "points": 90,
+   "comments": 53,
+   "published": "2026-12-13T18:47:49Z",
    "source": "Hacker News"
   }
  ],
@@ -111,14 +120,6 @@
    "error": "HTTPError: HTTP Error 400: Bad Request"
   },
   {
-   "source": "feed:Import AI",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "feed:Benn Stancil",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
    "source": "reddit:MachineLearning",
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
@@ -132,7 +133,7 @@
   },
   {
    "source": "reddit:LocalLLaMA",
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ]
 }

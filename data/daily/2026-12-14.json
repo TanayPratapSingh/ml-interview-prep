@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T01:59:47Z",
+ "counts": {
+  "jobs_open": 833,
+  "jobs_new": 1,
+  "papers": 0,
+  "posts": 4,
+  "hn": 4,
+  "reddit": 0,
+  "videos": 0,
+  "interview_intel": 0,
+  "errors": 7
+ },
+ "jobs_new": [
+  {
+   "id": "simplify:d1581ef1-7c94-4a8c-a443-9ed14d3b3953",
+   "company": "Persona AI",
+   "title": "Engineer 1 - Perception",
+   "location": "Houston, TX",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true",
+   "apply_url": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true",
+   "posted": "2026-12-13",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-14"
+  }
+ ],
+ "papers": [],
+ "posts": [
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "published": "2026-12-13T22:16:51Z",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it ...",
+   "source": "Simon Willison",
+   "topic": "llm"
+  },
+  {
+   "title": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
+   "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/",
+   "published": "2026-12-13T15:00:00Z",
+   "summary": "Using Turnitin's claimed 1% rate as a given, the simulation gave predictable writers a 69.5% chance of a false flag across 20 essays, versus 3.4% for others. The post I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers appeared first on Towards Data ...",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+   "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+   "published": "2026-12-13T13:31:59Z",
+   "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+   "url": "https://eugeneyan.com/speaking/neurips-2026",
+   "published": "2026-12-12T00:00:00Z",
+   "summary": "The nuance behind an aggregated eval score, and where evals go next.",
+   "source": "Eugene Yan",
+   "topic": "systems"
+  }
+ ],
+ "hn": [
+  {
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "discussion": "https://news.ycombinator.com/item?id=50869724",
+   "points": 426,
+   "comments": 143,
+   "published": "2026-12-12T21:18:38Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "discussion": "https://news.ycombinator.com/item?id=50879862",
+   "points": 352,
+   "comments": 235,
+   "published": "2026-12-13T19:06:06Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "discussion": "https://news.ycombinator.com/item?id=50876782",
+   "points": 253,
+   "comments": 40,
+   "published": "2026-12-13T14:26:20Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "discussion": "https://news.ycombinator.com/item?id=50879674",
+   "points": 90,
+   "comments": 53,
+   "published": "2026-12-13T18:47:49Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "huggingface:daily_papers",
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
