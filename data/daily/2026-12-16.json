@@ -1,0 +1,649 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T04:46:59Z",
+ "counts": {
+  "jobs_open": 841,
+  "jobs_new": 17,
+  "papers": 9,
+  "posts": 20,
+  "hn": 7,
+  "reddit": 0,
+  "videos": 0,
+  "interview_intel": 0,
+  "errors": 9
+ },
+ "jobs_new": [
+  {
+   "id": "ashby:hud:5e86e5e2-6b0a-41fd-b186-631b267a9cb6",
+   "company": "HUD",
+   "title": "Research Engineer Intern (Summer 2027)",
+   "location": "San Francisco; Singapore; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6",
+   "apply_url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application",
+   "posted": "2026-12-16",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "application-log",
+   "source": "ashby",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "simplify:185cc5fc-d8d0-48d4-a243-58dd6784f750",
+   "company": "Amazon",
+   "title": "Applied Scientist",
+   "location": "Boston, MA; Seattle, WA; SF; East Palo Alto, CA; NYC; Portland, OR",
+   "remote": false,
+   "url": "https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries",
+   "apply_url": "https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries",
+   "posted": "2026-12-16",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "simplify:5f55e672-fae6-4078-8e7b-c9afa79816b9",
+   "company": "DaVita",
+   "title": "Hospital Services Strategy and Operations Analyst",
+   "location": "Denver, CO",
+   "remote": false,
+   "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Hospital-Services-Strategy-and-Operations-Analyst_R0490033",
+   "apply_url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Hospital-Services-Strategy-and-Operations-Analyst_R0490033",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "simplify:68c84aaa-d2a5-4397-88d8-097b9fcc84f3",
+   "company": "Newell Brands",
+   "title": "AI Solutions Analyst",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "url": "https://jobs.newellbrands.com/job/Atlanta-AI-Talent-Development-Program,-Analyst-Geor/1458817100/?ats=successfactors",
+   "apply_url": "https://jobs.newellbrands.com/job/Atlanta-AI-Talent-Development-Program,-Analyst-Geor/1458817100/?ats=successfactors",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "simplify:5f4c313d-46fd-4741-b65c-70dbde4a0693",
+   "company": "KLA",
+   "title": "AI Deep Learning and Image Processing Engineer",
+   "location": "Milpitas, CA",
+   "remote": false,
+   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582",
+   "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "simplify:0a7be47b-cac7-43f0-969f-5e7d93def818",
+   "company": "Accenture",
+   "title": "AI Native Engineer - Technology",
+   "location": "Boston, MA; Seattle, WA; Houston, TX; SF; Austin, TX; Detroit, MI; LA; Morristown, NJ; Dallas, TX; Philadelphia, PA; Chicago, IL; Charlotte, NC; Arlington ...",
+   "remote": false,
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691",
+   "apply_url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "simplify:492c021a-11a9-45b0-8953-776aeaeda999",
+   "company": "Analog Devices",
+   "title": "Design Evaluation Engineer - ATE Products",
+   "location": "Wilmington, MA",
+   "remote": false,
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Evaluation-Engineer--ATE-Products_R268362",
+   "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Evaluation-Engineer--ATE-Products_R268362",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "simplify:e4f058b6-ac42-4067-8b56-653048329985",
+   "company": "Roblox",
+   "title": "Machine Learning Engineer to Early Career",
+   "location": "San Mateo, CA",
+   "remote": false,
+   "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+   "apply_url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "simplify:3ecd1fd5-e454-4681-876b-6e50cca55275",
+   "company": "Beth Israel Lahey Health",
+   "title": "Data Coordinator",
+   "location": "United States",
+   "remote": false,
+   "url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Data-Coordinator_JR105088-1",
+   "apply_url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Medical-Center/Data-Coordinator_JR105088-1",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "simplify:c86bf286-93e6-49db-9c1b-1606fa79e57a",
+   "company": "General Dynamics Mission Systems",
+   "title": "AI Innovator",
+   "location": "Pittsfield, MA",
+   "remote": false,
+   "url": "https://careers-gdms.icims.com/jobs/91570/job?mobile=true&needsRedirect=false",
+   "apply_url": "https://careers-gdms.icims.com/jobs/91570/job?mobile=true&needsRedirect=false",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "greenhouse:instacart:8487902",
+   "company": "Instacart",
+   "title": "Machine Learning Engineer, PhD Intern",
+   "location": "United States - Remote",
+   "remote": true,
+   "url": "https://instacart.careers/job/?gh_jid=8487902",
+   "apply_url": "https://instacart.careers/job/?gh_jid=8487902",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "greenhouse:instacart:8487972",
+   "company": "Instacart",
+   "title": "Machine Learning PhD Intern, Economics",
+   "location": "United States - Remote",
+   "remote": true,
+   "url": "https://instacart.careers/job/?gh_jid=8487972",
+   "apply_url": "https://instacart.careers/job/?gh_jid=8487972",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ashby:factory:3012b856-9dda-48b7-b497-8895de58ce55",
+   "company": "Factory",
+   "title": "Software Engineer, Data and AI",
+   "location": "San Francisco, CA",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/factory/3012b856-9dda-48b7-b497-8895de58ce55",
+   "apply_url": "https://jobs.ashbyhq.com/factory/3012b856-9dda-48b7-b497-8895de58ce55/application",
+   "posted": "2026-12-16",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "ai-startup",
+   "source": "ashby",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "greenhouse:databricks:8984921002",
+   "company": "Databricks",
+   "title": "Forward Deployed Engineer",
+   "location": "Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California ...",
+   "remote": true,
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "greenhouse:dropbox:8457829",
+   "company": "Dropbox",
+   "title": "Business Development Representative, DBX Agent Cloud",
+   "location": "Remote - US: Select locations",
+   "remote": true,
+   "url": "https://jobs.dropbox.com/listing/8457829?gh_jid=8457829",
+   "apply_url": "https://jobs.dropbox.com/listing/8457829?gh_jid=8457829",
+   "posted": "2026-12-15",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ashby:openai:795dbbc9-998d-4c9e-885a-5598553a186c",
+   "company": "OpenAI",
+   "title": "Data Scientist, Forward Deployed Engineering",
+   "location": "San Francisco",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c",
+   "apply_url": "https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c/application",
+   "posted": "2026-12-15",
+   "comp": "$347K to $445K • Offers Equity",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "ashby",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ashby:openai:fdf2201f-e2ad-4b4a-9da4-776f64b4fa62",
+   "company": "OpenAI",
+   "title": "Technical Sourcer, Research",
+   "location": "San Francisco; New York City; Seattle; US - Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/openai/fdf2201f-e2ad-4b4a-9da4-776f64b4fa62",
+   "apply_url": "https://jobs.ashbyhq.com/openai/fdf2201f-e2ad-4b4a-9da4-776f64b4fa62/application",
+   "posted": "2026-12-15",
+   "comp": "$136.8K to $240K • Offers Equity • Multiple Ranges",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "ashby",
+   "first_seen": "2026-12-16"
+  }
+ ],
+ "papers": [
+  {
+   "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+   "url": "https://huggingface.co/papers/2612.21257",
+   "arxiv": "https://arxiv.org/abs/2612.21257",
+   "upvotes": 18,
+   "github": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
+   "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and ...",
+   "published": "2026-12-14T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+   "url": "https://huggingface.co/papers/2612.11004",
+   "arxiv": "https://arxiv.org/abs/2612.11004",
+   "upvotes": 14,
+   "github": "https://github.com/SeerRay-Lab/AV-DuplexBench",
+   "summary": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across ...",
+   "published": "2026-12-15T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "url": "https://huggingface.co/papers/2612.22951",
+   "arxiv": "https://arxiv.org/abs/2612.22951",
+   "upvotes": 4,
+   "github": "https://github.com/TencentARC/JiT-World",
+   "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model ...",
+   "published": "2026-12-14T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+   "url": "https://huggingface.co/papers/2612.24800",
+   "arxiv": "https://arxiv.org/abs/2612.24800",
+   "upvotes": 4,
+   "github": "https://github.com/InternLM/Sage-Evolve",
+   "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers ...",
+   "published": "2026-12-15T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+   "url": "https://huggingface.co/papers/2612.13532",
+   "arxiv": "https://arxiv.org/abs/2612.13532",
+   "upvotes": 3,
+   "github": "https://github.com/bl9cksheep/touch-in-the-loop-code",
+   "summary": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm ...",
+   "published": "2026-12-08T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "360°-JEPA: Latent Prediction Is All You Need",
+   "url": "https://huggingface.co/papers/2612.22573",
+   "arxiv": "https://arxiv.org/abs/2612.22573",
+   "upvotes": 2,
+   "github": "",
+   "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled ...",
+   "published": "2026-12-14T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+   "url": "https://huggingface.co/papers/2612.20844",
+   "arxiv": "https://arxiv.org/abs/2612.20844",
+   "upvotes": 2,
+   "github": "https://github.com/pgg3/delta-softmax",
+   "summary": "Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit a strict rank ceiling, and decaying attention variants weaken persistent facts. We present Delta-Softmax Attention, equipping full attention with key-selective erasure via a thresholded cosine kernel. Its interference-free ...",
+   "published": "2026-12-13T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+   "url": "https://huggingface.co/papers/2612.24835",
+   "arxiv": "https://arxiv.org/abs/2612.24835",
+   "upvotes": 1,
+   "github": "",
+   "summary": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal ...",
+   "published": "2026-12-15T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+   "url": "https://huggingface.co/papers/2612.21000",
+   "arxiv": "https://arxiv.org/abs/2612.21000",
+   "upvotes": 0,
+   "github": "https://github.com/primorLee/I-WAM",
+   "summary": "In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time. Current world action models condition directly on raw human videos and infer the demonstrated interactions only indirectly through future-frame and action losses, which forces them to rely on large robot pretraining corpora and extensive human-robot ...",
+   "published": "2026-12-13T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "How Harbor Became the Standard for AI Agent Evals , Alex Shaw, Manifest",
+   "url": "https://latent.space/p/harbor/",
+   "published": "2026-12-15T21:51:03Z",
+   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "published": "2026-12-15T20:59:02Z",
+   "summary": "Algorithms & Theory",
+   "source": "Google Research",
+   "topic": "research"
+  },
+  {
+   "title": "I want your feedback",
+   "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+   "published": "2026-12-15T20:02:30Z",
+   "summary": "Take the 2026 readers’ survey, fabulous prizes await!",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "Isolating, observing and controlling AI agents",
+   "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+   "published": "2026-12-15T18:05:53Z",
+   "summary": "",
+   "source": "Netflix TechBlog",
+   "topic": "systems"
+  },
+  {
+   "title": "How Netflix Sees Inside GenAI Requests",
+   "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+   "published": "2026-12-15T18:05:43Z",
+   "summary": "",
+   "source": "Netflix TechBlog",
+   "topic": "systems"
+  },
+  {
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "published": "2026-12-15T18:00:53Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published": "2026-12-15T18:00:00Z",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published": "2026-12-15T18:00:00Z",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "published": "2026-12-15T15:47:52Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "published": "2026-12-15T15:13:08Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "Beyond None: Using Sentinel Values in Python the Right Way",
+   "url": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
+   "published": "2026-12-15T15:00:00Z",
+   "summary": "three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "How to Fix Power BI Matrix Totals That Don't Match the Column Sums",
+   "url": "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/",
+   "published": "2026-12-15T14:00:00Z",
+   "summary": "A limited many-to-many relationship leaves the total unfiltered; this walkthrough fixes it with Visual Totals or a SUMMARIZECOLUMNS and SUMX measure. The post How to Fix Power BI Matrix Totals That Don't Match the Column Sums appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+   "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+   "published": "2026-12-15T13:31:52Z",
+   "summary": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
+   "url": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+   "published": "2026-12-15T13:00:00Z",
+   "summary": "I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the future of Bitcoin.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "Can you trust Hugging Face downloads as a metric of success?",
+   "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+   "published": "2026-12-15T12:02:51Z",
+   "summary": "+ a constant acceleration in local model adoption across 2026.",
+   "source": "Interconnects (Nathan Lambert)",
+   "topic": "post-training"
+  },
+  {
+   "title": "I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part",
+   "url": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/",
+   "published": "2026-12-15T12:00:00Z",
+   "summary": "How agents, data apps, and automation bots are pulling data scientists toward solution-architect work. The post I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "published": "2026-12-15T08:00:00Z",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "published": "2026-12-15T06:00:00Z",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "published": "2026-12-15T00:00:00Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "published": "2026-12-15T00:00:00Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  }
+ ],
+ "hn": [
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "discussion": "https://news.ycombinator.com/item?id=50899404",
+   "points": 907,
+   "comments": 434,
+   "published": "2026-12-15T00:41:50Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "discussion": "https://news.ycombinator.com/item?id=50905666",
+   "points": 368,
+   "comments": 126,
+   "published": "2026-12-15T14:53:47Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "discussion": "https://news.ycombinator.com/item?id=50911482",
+   "points": 283,
+   "comments": 91,
+   "published": "2026-12-15T22:07:20Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Verification of the Alpöge to Anonymous to Claude Lean Proofs",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "discussion": "https://news.ycombinator.com/item?id=50899093",
+   "points": 147,
+   "comments": 138,
+   "published": "2026-12-15T00:05:28Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI was cheap until we couldn't work without it",
+   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "discussion": "https://news.ycombinator.com/item?id=50911359",
+   "points": 137,
+   "comments": 183,
+   "published": "2026-12-15T21:57:34Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "discussion": "https://news.ycombinator.com/item?id=50899739",
+   "points": 126,
+   "comments": 61,
+   "published": "2026-12-15T01:24:02Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Browser in the Agent API",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "discussion": "https://news.ycombinator.com/item?id=50905922",
+   "points": 91,
+   "comments": 57,
+   "published": "2026-12-15T15:13:59Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Google DeepMind",
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
