@@ -1,0 +1,668 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T16:21:39Z",
+ "counts": {
+  "jobs_open": 851,
+  "jobs_new": 21,
+  "papers": 10,
+  "posts": 12,
+  "hn": 8,
+  "reddit": 0,
+  "videos": 0,
+  "interview_intel": 0,
+  "errors": 9
+ },
+ "jobs_new": [
+  {
+   "id": "simplify:b0d011aa-b8d5-43d0-ae2c-258af6315942",
+   "company": "Adaptive Security",
+   "title": "Data Annotation Analyst",
+   "location": "NYC",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/adaptivesecurity/257a3f53-f799-434c-a1c6-a8d9b7e2d480/application?embed=true",
+   "apply_url": "https://jobs.ashbyhq.com/adaptivesecurity/257a3f53-f799-434c-a1c6-a8d9b7e2d480/application?embed=true",
+   "posted": "2026-12-18",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:258c75b6-5887-4ae3-a852-6172ab1ff52b",
+   "company": "Good Apple",
+   "title": "Data Analyst",
+   "location": "NYC",
+   "remote": false,
+   "url": "https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst",
+   "apply_url": "https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst",
+   "posted": "2026-12-18",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:9548272f-11ce-4e09-908a-bad97f0ca3ff",
+   "company": "NVIDIA",
+   "title": "Developer Technology Engineer New Grad - AI",
+   "location": "Salt Lake City, UT; Austin, TX; Redmond, WA; Santa Clara, CA; Durham, NC; Boulder, CO",
+   "remote": false,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
+   "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
+   "posted": "2026-12-18",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:0112e571-6500-4aa8-b0c3-ce2bcdd18ffd",
+   "company": "Computational Physics",
+   "title": "Research Scientist",
+   "location": "Washington, DC",
+   "remote": false,
+   "url": "https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017",
+   "apply_url": "https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017",
+   "posted": "2026-12-18",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:56a3af2c-ffd0-4267-844e-96bf59813191",
+   "company": "Harwood International",
+   "title": "AI & Business Solutions Analyst",
+   "location": "Dallas, TX",
+   "remote": false,
+   "url": "https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e",
+   "apply_url": "https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e",
+   "posted": "2026-12-18",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:a16aeb69-9dde-4701-add6-37d32a7737fa",
+   "company": "Harvard University",
+   "title": "Strategic Analytics Fellow",
+   "location": "Cambridge, MA",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017533636",
+   "apply_url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017533636",
+   "posted": "2026-12-18",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:7fb641c7-7c13-4db8-87e8-0fce73ae9aea",
+   "company": "Trafigura",
+   "title": "Associate Forward Deployed Engineer",
+   "location": "Houston, TX",
+   "remote": false,
+   "url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223",
+   "apply_url": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223",
+   "posted": "2026-12-18",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:fb25f8b1-3b94-4b75-8ef4-751f41c590dd",
+   "company": "University of Texas at Austin",
+   "title": "Student Data Analyst",
+   "location": "Austin, TX",
+   "remote": false,
+   "url": "https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Student-Data-Analyst_R_00049444",
+   "apply_url": "https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Student-Data-Analyst_R_00049444",
+   "posted": "2026-12-17",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:16881d9c-245e-417a-a55e-7240306b2f3b",
+   "company": "Integrity",
+   "title": "Data Analyst 1",
+   "location": "Orange, CA",
+   "remote": false,
+   "url": "https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/Orange-CA/Data-Analyst_JR5177",
+   "apply_url": "https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/Orange-CA/Data-Analyst_JR5177",
+   "posted": "2026-12-17",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:a15b6e96-3a8e-4d57-ae65-d6b0d5c6f178",
+   "company": "Triumph Labs",
+   "title": "Data Engineer",
+   "location": "SF",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true",
+   "apply_url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true",
+   "posted": "2026-12-17",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:f95b5012-9114-4f7c-800d-7dd6492b369b",
+   "company": "UCSF",
+   "title": "Research Data Analyst",
+   "location": "SF",
+   "remote": false,
+   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12360",
+   "apply_url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12360",
+   "posted": "2026-12-17",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:1b0ab6a6-fabd-4105-a213-f5c5cb52880d",
+   "company": "Evio",
+   "title": "Associate AI Software Engineer",
+   "location": "Remote in USA",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/evio/jobs/4765515005",
+   "apply_url": "https://job-boards.greenhouse.io/evio/jobs/4765515005",
+   "posted": "2026-12-17",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:b45aa57d-5755-4953-ab7e-11f01bbfb986",
+   "company": "HUB",
+   "title": "Business Intelligence Associate",
+   "location": "Wilmington, MA",
+   "remote": false,
+   "url": "https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Wilmington-MA/Business-Intelligence-Associate_R0040113",
+   "apply_url": "https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Wilmington-MA/Business-Intelligence-Associate_R0040113",
+   "posted": "2026-12-17",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:f961cd0e-c32d-4128-b0a5-0a2250a787ca",
+   "company": "Northwestern Medicine",
+   "title": "Analytics Support Analyst",
+   "location": "Chicago, IL",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167763459",
+   "apply_url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167763459",
+   "posted": "2026-12-17",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:89974596-3f08-4697-b7f7-a4e707a77aad",
+   "company": "Goaly",
+   "title": "AI Infra Engineer New Grad",
+   "location": "Palo Alto, CA",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?embed=true",
+   "apply_url": "https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?embed=true",
+   "posted": "2026-12-17",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:6bffde57-eadd-479a-a932-d6e0d43430e1",
+   "company": "Wawa",
+   "title": "Associate Data Engineer",
+   "location": "United States",
+   "remote": false,
+   "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072",
+   "apply_url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072",
+   "posted": "2026-12-17",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "simplify:c9da7baa-68c1-4f51-80a6-e5e428abf000",
+   "company": "Altium Packaging",
+   "title": "Information Analyst 1",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "url": "https://ccc.wd5.myworkdayjobs.com/ccc_External/job/Atlanta-GA/information-Analyst-I_R22163",
+   "apply_url": "https://ccc.wd5.myworkdayjobs.com/ccc_External/job/Atlanta-GA/information-Analyst-I_R22163",
+   "posted": "2026-12-17",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "ashby:composio:3b53bba3-0f24-400a-b095-89800c559976",
+   "company": "Composio",
+   "title": "Search and Optimization Engineer",
+   "location": "San Francisco",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/composio/3b53bba3-0f24-400a-b095-89800c559976",
+   "apply_url": "https://jobs.ashbyhq.com/composio/3b53bba3-0f24-400a-b095-89800c559976/application",
+   "posted": "2026-12-18",
+   "comp": "$200K to $400K",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "application-log",
+   "source": "ashby",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "ashby:openai:d40e865d-d400-4ff6-a0d1-4b621689723a",
+   "company": "OpenAI",
+   "title": "Analog Design Engineer, AI for Chip Design",
+   "location": "San Francisco",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+   "apply_url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a/application",
+   "posted": "2026-12-18",
+   "comp": "$287K to $485K • Offers Equity",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "ashby",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "ashby:openai:9a625bed-2432-43c2-a31e-05e862633819",
+   "company": "OpenAI",
+   "title": "AI Support Engineer, Ads - San Francisco",
+   "location": "San Francisco",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
+   "apply_url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819/application",
+   "posted": "2026-12-17",
+   "comp": "$180K to $260K • Offers Equity",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "ashby",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "ashby:mercor:da3f6d36-022d-4b64-a2cc-bbf1a424cc70",
+   "company": "Mercor",
+   "title": "Member of Technical Staff, Fraud Engineering",
+   "location": "New York City",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/mercor/da3f6d36-022d-4b64-a2cc-bbf1a424cc70",
+   "apply_url": "https://jobs.ashbyhq.com/mercor/da3f6d36-022d-4b64-a2cc-bbf1a424cc70/application",
+   "posted": "2026-12-17",
+   "comp": "$200K to $500K • Offers Equity",
+   "early_career": false,
+   "sponsorship": "citizens_only",
+   "group": "ai-startup",
+   "source": "ashby",
+   "first_seen": "2026-12-18"
+  }
+ ],
+ "papers": [
+  {
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "url": "https://huggingface.co/papers/2612.23279",
+   "arxiv": "https://arxiv.org/abs/2612.23279",
+   "upvotes": 305,
+   "github": "https://github.com/lab260ai/AASIST4",
+   "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks ...",
+   "published": "2026-12-14T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "url": "https://huggingface.co/papers/2612.29238",
+   "arxiv": "https://arxiv.org/abs/2612.29238",
+   "upvotes": 56,
+   "github": "https://github.com/OpenEnvision/WorldAtlas",
+   "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects ...",
+   "published": "2026-12-17T17:43:42Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "url": "https://huggingface.co/papers/2612.29160",
+   "arxiv": "https://arxiv.org/abs/2612.29160",
+   "upvotes": 56,
+   "github": "https://github.com/DAGroup-PKU/ESPA",
+   "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources ...",
+   "published": "2026-12-17T17:08:15Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "url": "https://huggingface.co/papers/2612.27404",
+   "arxiv": "https://arxiv.org/abs/2612.27404",
+   "upvotes": 45,
+   "github": "https://github.com/worv-ai/COOK-E",
+   "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current ...",
+   "published": "2026-12-16T19:04:53Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "url": "https://huggingface.co/papers/2612.29132",
+   "arxiv": "https://arxiv.org/abs/2612.29132",
+   "upvotes": 43,
+   "github": "https://github.com/LARK-AI-Lab/Recurva",
+   "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization ...",
+   "published": "2026-12-17T16:56:37Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "PEAR-Go: Learning to Use Robots Efficiently",
+   "url": "https://huggingface.co/papers/2612.29072",
+   "arxiv": "https://arxiv.org/abs/2612.29072",
+   "upvotes": 38,
+   "github": "https://github.com/czg1225/PEAR-Go",
+   "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both ...",
+   "published": "2026-12-17T16:26:37Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+   "url": "https://huggingface.co/papers/2612.29005",
+   "arxiv": "https://arxiv.org/abs/2612.29005",
+   "upvotes": 37,
+   "github": "https://github.com/CoderChen01/agentic-behavioral-perception",
+   "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full ...",
+   "published": "2026-12-17T15:58:28Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "url": "https://huggingface.co/papers/2612.28817",
+   "arxiv": "https://arxiv.org/abs/2612.28817",
+   "upvotes": 35,
+   "github": "https://github.com/Tulirous/ARC-AGI-3D",
+   "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing ...",
+   "published": "2026-12-17T14:40:56Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "url": "https://huggingface.co/papers/2612.29408",
+   "arxiv": "https://arxiv.org/abs/2612.29408",
+   "upvotes": 35,
+   "github": "https://github.com/mbzuai-oryx/autocv-bench",
+   "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and ...",
+   "published": "2026-12-17T18:54:49Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+   "url": "https://huggingface.co/papers/2612.28590",
+   "arxiv": "https://arxiv.org/abs/2612.28590",
+   "upvotes": 21,
+   "github": "https://github.com/UNIA0735/roboforcing-code",
+   "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to ...",
+   "published": "2026-12-17T13:00:36Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "Dark Factories Are Total Bullshit , Atlassian CEO Mike Cannon-Brookes",
+   "url": "https://latent.space/p/atlassian/",
+   "published": "2026-12-18T15:00:00Z",
+   "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "The Data Scientist Who Never Built a Model",
+   "url": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
+   "published": "2026-12-18T15:00:00Z",
+   "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
+   "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
+   "published": "2026-12-18T14:00:00Z",
+   "summary": "How attackers copy models via distillation or tamper with data, weights, and knowledge bases, and why visibility, limited trust, and governance help. The post Protecting Your AI Crown Jewels: 3 Defense Principles appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
+   "url": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
+   "published": "2026-12-18T13:00:00Z",
+   "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+   "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+   "published": "2026-12-18T12:00:00Z",
+   "summary": "Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces. The post Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00Z",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "published": "2026-12-18T05:00:13Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "[AINews] Claude Conjectures , up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "url": "https://latent.space/p/ainews-claude-conjectures/",
+   "published": "2026-12-18T03:39:31Z",
+   "summary": "December 17, 2026 , Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "published": "2026-12-17T19:24:18Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "published": "2026-12-17T17:52:43Z",
+   "summary": "",
+   "source": "Hugging Face blog",
+   "topic": "llm"
+  },
+  {
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "published": "2026-12-17T17:00:00Z",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "source": "OpenAI",
+   "topic": "research"
+  }
+ ],
+ "hn": [
+  {
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "discussion": "https://news.ycombinator.com/item?id=50938868",
+   "points": 649,
+   "comments": 386,
+   "published": "2026-12-17T17:05:34Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "discussion": "https://news.ycombinator.com/item?id=50938539",
+   "points": 450,
+   "comments": 195,
+   "published": "2026-12-17T16:45:43Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "discussion": "https://news.ycombinator.com/item?id=50948647",
+   "points": 296,
+   "comments": 127,
+   "published": "2026-12-18T08:44:07Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Bill C-22 creates the data target Ottawa's own threat assessment warns about",
+   "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+   "discussion": "https://news.ycombinator.com/item?id=50936494",
+   "points": 200,
+   "comments": 1,
+   "published": "2026-12-17T14:45:10Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "If AI takes all the jobs, what will people do all day?",
+   "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+   "discussion": "https://news.ycombinator.com/item?id=50935626",
+   "points": 158,
+   "comments": 437,
+   "published": "2026-12-17T13:40:46Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI companies said the quiet part out loud",
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "discussion": "https://news.ycombinator.com/item?id=50943084",
+   "points": 140,
+   "comments": 203,
+   "published": "2026-12-17T21:33:07Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "New Mistral Model",
+   "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+   "discussion": "https://news.ycombinator.com/item?id=50937281",
+   "points": 135,
+   "comments": 26,
+   "published": "2026-12-17T15:30:01Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+   "url": "https://www.gr.inc/releases/relic",
+   "discussion": "https://news.ycombinator.com/item?id=50946994",
+   "points": 117,
+   "comments": 47,
+   "published": "2026-12-18T04:32:10Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Google DeepMind",
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
