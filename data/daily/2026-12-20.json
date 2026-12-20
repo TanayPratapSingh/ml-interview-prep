@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T15:42:45Z",
+ "counts": {
+  "jobs_open": 840,
+  "jobs_new": 2,
+  "papers": 10,
+  "posts": 2,
+  "hn": 9,
+  "reddit": 0,
+  "videos": 1,
+  "interview_intel": 1,
+  "errors": 8
+ },
+ "jobs_new": [
+  {
+   "id": "simplify:5a3d0683-c5d9-4245-ae1c-b2dc51f6913b",
+   "company": "Parambil",
+   "title": "Forward Deployed Engineer",
+   "location": "NYC",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd/application?embed=true",
+   "apply_url": "https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd/application?embed=true",
+   "posted": "2026-12-20",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "simplify:78f3a2ae-f3f0-46b2-b702-483c27e0ef27",
+   "company": "Gartner",
+   "title": "Associate Data Analyst",
+   "location": "Stamford, CT; Irving, TX",
+   "remote": false,
+   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838",
+   "apply_url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838",
+   "posted": "2026-12-20",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-20"
+  }
+ ],
+ "papers": [
+  {
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "url": "https://huggingface.co/papers/2612.23279",
+   "arxiv": "https://arxiv.org/abs/2612.23279",
+   "upvotes": 91,
+   "github": "https://github.com/lab260ai/AASIST4",
+   "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks ...",
+   "published": "2026-12-14T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "url": "https://huggingface.co/papers/2612.28817",
+   "arxiv": "https://arxiv.org/abs/2612.28817",
+   "upvotes": 85,
+   "github": "https://github.com/Tulirous/ARC-AGI-3D",
+   "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing ...",
+   "published": "2026-12-17T14:40:56Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "url": "https://huggingface.co/papers/2612.29160",
+   "arxiv": "https://arxiv.org/abs/2612.29160",
+   "upvotes": 67,
+   "github": "https://github.com/DAGroup-PKU/ESPA",
+   "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources ...",
+   "published": "2026-12-17T17:08:15Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "url": "https://huggingface.co/papers/2612.29238",
+   "arxiv": "https://arxiv.org/abs/2612.29238",
+   "upvotes": 58,
+   "github": "https://github.com/OpenEnvision/WorldAtlas",
+   "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects ...",
+   "published": "2026-12-17T17:43:42Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "url": "https://huggingface.co/papers/2612.25628",
+   "arxiv": "https://arxiv.org/abs/2612.25628",
+   "upvotes": 52,
+   "github": "",
+   "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To ...",
+   "published": "2026-12-15T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "url": "https://huggingface.co/papers/2612.29132",
+   "arxiv": "https://arxiv.org/abs/2612.29132",
+   "upvotes": 51,
+   "github": "https://github.com/LARK-AI-Lab/Recurva",
+   "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization ...",
+   "published": "2026-12-17T16:56:37Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "PEAR-Go: Learning to Use Robots Efficiently",
+   "url": "https://huggingface.co/papers/2612.29072",
+   "arxiv": "https://arxiv.org/abs/2612.29072",
+   "upvotes": 48,
+   "github": "https://github.com/czg1225/PEAR-Go",
+   "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both ...",
+   "published": "2026-12-17T16:26:37Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "url": "https://huggingface.co/papers/2612.29408",
+   "arxiv": "https://arxiv.org/abs/2612.29408",
+   "upvotes": 47,
+   "github": "https://github.com/mbzuai-oryx/autocv-bench",
+   "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and ...",
+   "published": "2026-12-17T18:54:49Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+   "url": "https://huggingface.co/papers/2612.29005",
+   "arxiv": "https://arxiv.org/abs/2612.29005",
+   "upvotes": 42,
+   "github": "https://github.com/CoderChen01/agentic-behavioral-perception",
+   "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full ...",
+   "published": "2026-12-17T15:58:28Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "url": "https://huggingface.co/papers/2612.29130",
+   "arxiv": "https://arxiv.org/abs/2612.29130",
+   "upvotes": 24,
+   "github": "https://github.com/IsraelBenDavid/StereoGraft",
+   "summary": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge ...",
+   "published": "2026-12-17T16:53:57Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "Inverse Problem Identifiability, Explained Through Constraint Sets",
+   "url": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/",
+   "published": "2026-12-20T13:00:00Z",
+   "summary": "A Hessian determinant test for local identifiability, plus a two-parameter toy model where the intersection angle sets loss conditioning. The post Inverse Problem Identifiability, Explained Through Constraint Sets appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+   "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+   "published": "2026-12-19T16:10:03Z",
+   "summary": "Community Wisdom 310",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  }
+ ],
+ "hn": [
+  {
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "discussion": "https://news.ycombinator.com/item?id=50966598",
+   "points": 2020,
+   "comments": 480,
+   "published": "2026-12-19T16:14:51Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "discussion": "https://news.ycombinator.com/item?id=50971112",
+   "points": 885,
+   "comments": 404,
+   "published": "2026-12-19T22:47:07Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "1Password to stop using Linux devices after fake job interview led to breach",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "discussion": "https://news.ycombinator.com/item?id=50965782",
+   "points": 428,
+   "comments": 382,
+   "published": "2026-12-19T15:15:45Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Cancel Claude and Keep AI Research Open",
+   "url": "https://dumpclaude.com/",
+   "discussion": "https://news.ycombinator.com/item?id=50970379",
+   "points": 268,
+   "comments": 63,
+   "published": "2026-12-19T21:29:21Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "discussion": "https://news.ycombinator.com/item?id=50967147",
+   "points": 109,
+   "comments": 31,
+   "published": "2026-12-19T16:58:16Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+   "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+   "discussion": "https://news.ycombinator.com/item?id=50964415",
+   "points": 92,
+   "comments": 15,
+   "published": "2026-12-19T12:36:06Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "discussion": "https://news.ycombinator.com/item?id=50967788",
+   "points": 87,
+   "comments": 9,
+   "published": "2026-12-19T17:41:33Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "SSHush to a policy-aware SSH agent",
+   "url": "https://sshu.sh/",
+   "discussion": "https://news.ycombinator.com/item?id=50970919",
+   "points": 86,
+   "comments": 22,
+   "published": "2026-12-19T22:27:57Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AMD's Venice SoC: Navigating the Data Canals",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "discussion": "https://news.ycombinator.com/item?id=50973175",
+   "points": 84,
+   "comments": 24,
+   "published": "2026-12-20T03:36:13Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [
+  {
+   "title": "Depth vs. Width, Looped Transformers & MoE Routing | Stanford CS312 Quiz 5 Review with Suhas Kotha",
+   "url": "https://www.youtube.com/watch?v=EtQ5aZvzEew",
+   "id": "EtQ5aZvzEew",
+   "published": "2026-12-19T18:00:08Z",
+   "source": "Stanford Online"
+  }
+ ],
+ "interview_intel": [
+  {
+   "title": "1Password to stop using Linux devices after fake job interview led to breach",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "discussion": "https://news.ycombinator.com/item?id=50965782",
+   "points": 428,
+   "comments": 382,
+   "published": "2026-12-19T15:15:45Z",
+   "source": "Hacker News"
+  }
+ ],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
