@@ -1,0 +1,594 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T17:36:11Z",
+ "counts": {
+  "jobs_open": 831,
+  "jobs_new": 8,
+  "papers": 10,
+  "posts": 21,
+  "hn": 14,
+  "reddit": 0,
+  "videos": 1,
+  "interview_intel": 0,
+  "errors": 9
+ },
+ "jobs_new": [
+  {
+   "id": "simplify:f73cca89-9c40-48ab-8aa4-7b5236ab70b5",
+   "company": "CenturyLink",
+   "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
+   "location": "Remote in USA",
+   "remote": true,
+   "url": "https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors",
+   "apply_url": "https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors",
+   "posted": "2026-12-21",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "simplify:c8fc41ea-7be1-470b-af9e-c1ad534d8b3b",
+   "company": "Alloy Partners",
+   "title": "Software Engineer - Digital Health & AI",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "url": "https://apply.workable.com/alloy-partners/j/427D8B6A74/apply",
+   "apply_url": "https://apply.workable.com/alloy-partners/j/427D8B6A74/apply",
+   "posted": "2026-12-21",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "simplify:72d1999b-3690-486d-a07f-84d2f391a9d8",
+   "company": "Omnicom Group",
+   "title": "Digital Analytics Associate",
+   "location": "NYC",
+   "remote": false,
+   "url": "https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Associate--Analytics_R20776",
+   "apply_url": "https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Associate--Analytics_R20776",
+   "posted": "2026-12-21",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "simplify:ef092e08-0756-4cd7-bb95-bf508b0bd0ab",
+   "company": "CapTech Consulting",
+   "title": "Data Engineering Associate Consultant",
+   "location": "Philadelphia, PA; Richmond, VA; Charlotte, NC; Columbus, OH; Denver, CO; Atlanta, GA",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097",
+   "apply_url": "https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097",
+   "posted": "2026-12-21",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "simplify:503b6054-a33f-4277-92e7-599bea0b40d5",
+   "company": "Westinghouse Electric Company",
+   "title": "Chemistry Technician - Nuclear",
+   "location": "Wadsworth, TX",
+   "remote": false,
+   "url": "https://careers.westinghousenuclear.com/WECTEC_Staffing/job/Wadsworth-Chemistry-Technician-TX-77483/1460539100/?ats=successfactors",
+   "apply_url": "https://careers.westinghousenuclear.com/WECTEC_Staffing/job/Wadsworth-Chemistry-Technician-TX-77483/1460539100/?ats=successfactors",
+   "posted": "2026-12-21",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "simplify:4b20627d-0c8a-4e6a-8091-a9907c2cb6bb",
+   "company": "NVIDIA",
+   "title": "Postdoctoral Researcher New Grad - Quantum Simulation and AI Research",
+   "location": "Austin, TX; Santa Clara, CA",
+   "remote": false,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089",
+   "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089",
+   "posted": "2026-12-21",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "ashby:braintrust:0dd5a2cc-ad52-491a-a77a-777454ad12da",
+   "company": "Braintrust",
+   "title": "Software Engineer, Managed Agents",
+   "location": "San Francisco; New York City; Seattle",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da",
+   "apply_url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da/application",
+   "posted": "2026-12-22",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "ai-startup",
+   "source": "ashby",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "ashby:openai:1f9c3666-82c8-45a7-8d4b-633a265ce996",
+   "company": "OpenAI",
+   "title": "Data Scientist, Identity",
+   "location": "San Francisco",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996",
+   "apply_url": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996/application",
+   "posted": "2026-12-22",
+   "comp": "$293K to $515K • Offers Equity",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "ashby",
+   "first_seen": "2026-12-22"
+  }
+ ],
+ "papers": [
+  {
+   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+   "url": "https://huggingface.co/papers/2612.34628",
+   "arxiv": "https://arxiv.org/abs/2612.34628",
+   "upvotes": 166,
+   "github": "",
+   "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+   "url": "https://huggingface.co/papers/2612.18102",
+   "arxiv": "https://arxiv.org/abs/2612.18102",
+   "upvotes": 132,
+   "github": "https://github.com/cyberplayground-bench/cyberplayground",
+   "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing ...",
+   "published": "2026-12-11T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Ichnia: From General to Medical Deep Research",
+   "url": "https://huggingface.co/papers/2612.34550",
+   "arxiv": "https://arxiv.org/abs/2612.34550",
+   "upvotes": 43,
+   "github": "https://github.com/AQ-MedAI/Ichnia",
+   "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Keep Moving, Robot",
+   "url": "https://huggingface.co/papers/2612.35234",
+   "arxiv": "https://arxiv.org/abs/2612.35234",
+   "upvotes": 37,
+   "github": "https://github.com/SuhZhang/AsyncRUA",
+   "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+   "url": "https://huggingface.co/papers/2612.33656",
+   "arxiv": "https://arxiv.org/abs/2612.33656",
+   "upvotes": 36,
+   "github": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
+   "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by ...",
+   "published": "2026-12-20T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+   "url": "https://huggingface.co/papers/2612.34071",
+   "arxiv": "https://arxiv.org/abs/2612.34071",
+   "upvotes": 36,
+   "github": "https://github.com/cyw-3d/CoSiT",
+   "summary": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+   "url": "https://huggingface.co/papers/2612.34577",
+   "arxiv": "https://arxiv.org/abs/2612.34577",
+   "upvotes": 34,
+   "github": "https://github.com/lllab-org/llscenes",
+   "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+   "url": "https://huggingface.co/papers/2612.29342",
+   "arxiv": "https://arxiv.org/abs/2612.29342",
+   "upvotes": 33,
+   "github": "https://github.com/DAGroup-PKU/SwiftWAM",
+   "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM ...",
+   "published": "2026-12-17T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+   "url": "https://huggingface.co/papers/2612.31362",
+   "arxiv": "https://arxiv.org/abs/2612.31362",
+   "upvotes": 28,
+   "github": "https://github.com/spatial-agi/awesome-spatial-intelligence",
+   "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and ...",
+   "published": "2026-12-18T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+   "url": "https://huggingface.co/papers/2612.32326",
+   "arxiv": "https://arxiv.org/abs/2612.32326",
+   "upvotes": 19,
+   "github": "https://github.com/baidubce/Miaoda-Bench",
+   "summary": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a ...",
+   "published": "2026-12-19T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
+   "url": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
+   "published": "2026-12-22T16:53:47Z",
+   "summary": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "Embedding-free topic discovery in Google Shopping",
+   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+   "published": "2026-12-22T15:57:40Z",
+   "summary": "Machine Intelligence",
+   "source": "Google Research",
+   "topic": "research"
+  },
+  {
+   "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
+   "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
+   "published": "2026-12-22T15:00:00Z",
+   "summary": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed and resilience for I/O-bound work.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads",
+   "url": "https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/",
+   "published": "2026-12-22T14:00:00Z",
+   "summary": "Each feature comes with runnable PySpark code on Windows, plus a timing test where single-task execution took a median 51.5 ms against 92.9 ms. The post 5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+   "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+   "published": "2026-12-22T13:31:57Z",
+   "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
+   "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
+   "published": "2026-12-22T13:00:00Z",
+   "summary": "Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and vision-language models over the holiday break.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown",
+   "url": "https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/",
+   "published": "2026-12-22T12:00:00Z",
+   "summary": "With interrupt(), SqliteSaver, and a FastAPI review page, the gate catches a gpt-4.1-mini draft that promised an unapproved $49 shipping refund. The post How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+   "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+   "published": "2026-12-22T03:18:21Z",
+   "summary": "December 21, 2026 , Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "published": "2026-12-22T00:00:00Z",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "published": "2026-12-21T23:47:39Z",
+   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free ...",
+   "source": "Simon Willison",
+   "topic": "llm"
+  },
+  {
+   "title": "Is It Still Worth Learning to Code in the Age of AI?",
+   "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+   "published": "2026-12-21T23:10:40Z",
+   "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+   "source": "Sebastian Raschka",
+   "topic": "llm"
+  },
+  {
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+   "published": "2026-12-21T22:53:28Z",
+   "summary": "Hi, I’m Sebastian Raschka.",
+   "source": "Sebastian Raschka",
+   "topic": "llm"
+  },
+  {
+   "title": "Hardening Neural Networks for Space",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "published": "2026-12-21T21:30:00Z",
+   "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments, places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors ...",
+   "source": "BAIR",
+   "topic": "research"
+  },
+  {
+   "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+   "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+   "published": "2026-12-21T21:09:52Z",
+   "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "Learning Continually from Inference Compute",
+   "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+   "published": "2026-12-21T20:54:00Z",
+   "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a ...",
+   "source": "BAIR",
+   "topic": "research"
+  },
+  {
+   "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+   "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+   "published": "2026-12-21T20:38:06Z",
+   "summary": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "published": "2026-12-21T19:58:55Z",
+   "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+   "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+   "published": "2026-12-21T15:00:00Z",
+   "summary": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
+   "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
+   "published": "2026-12-21T13:00:00Z",
+   "summary": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "published": "2026-12-21T00:00:00Z",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "published": "2026-12-21T00:00:00Z",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "source": "OpenAI",
+   "topic": "research"
+  }
+ ],
+ "hn": [
+  {
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "discussion": "https://news.ycombinator.com/item?id=51002442",
+   "points": 1438,
+   "comments": 439,
+   "published": "2026-12-22T06:05:14Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "url": "https://news.ycombinator.com/item?id=51004044",
+   "discussion": "https://news.ycombinator.com/item?id=51004044",
+   "points": 1075,
+   "comments": 475,
+   "published": "2026-12-22T09:36:14Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "discussion": "https://news.ycombinator.com/item?id=50996047",
+   "points": 910,
+   "comments": 261,
+   "published": "2026-12-21T19:52:37Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "discussion": "https://news.ycombinator.com/item?id=51002896",
+   "points": 907,
+   "comments": 409,
+   "published": "2026-12-22T07:21:28Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "discussion": "https://news.ycombinator.com/item?id=50999634",
+   "points": 673,
+   "comments": 101,
+   "published": "2026-12-22T00:09:39Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude sabotaged latest Strata release?",
+   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "discussion": "https://news.ycombinator.com/item?id=50994725",
+   "points": 407,
+   "comments": 92,
+   "published": "2026-12-21T18:40:23Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "discussion": "https://news.ycombinator.com/item?id=51008586",
+   "points": 374,
+   "comments": 84,
+   "published": "2026-12-22T15:58:09Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "discussion": "https://news.ycombinator.com/item?id=50990663",
+   "points": 359,
+   "comments": 169,
+   "published": "2026-12-21T13:56:21Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "discussion": "https://news.ycombinator.com/item?id=50992330",
+   "points": 329,
+   "comments": 98,
+   "published": "2026-12-21T15:50:02Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "discussion": "https://news.ycombinator.com/item?id=50995231",
+   "points": 183,
+   "comments": 119,
+   "published": "2026-12-21T19:10:16Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+   "discussion": "https://news.ycombinator.com/item?id=50995436",
+   "points": 176,
+   "comments": 1,
+   "published": "2026-12-21T19:20:53Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "discussion": "https://news.ycombinator.com/item?id=51001491",
+   "points": 125,
+   "comments": 23,
+   "published": "2026-12-22T03:39:25Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "url": "https://iacr.org/policy/ai_statement.html",
+   "discussion": "https://news.ycombinator.com/item?id=50998800",
+   "points": 104,
+   "comments": 22,
+   "published": "2026-12-21T22:56:11Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+   "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+   "discussion": "https://news.ycombinator.com/item?id=50993159",
+   "points": 91,
+   "comments": 132,
+   "published": "2026-12-21T16:49:21Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [
+  {
+   "title": "What Should You Study as AI Moves Fast? Advice from Afshine & Shervine Amidi at Stanford",
+   "url": "https://www.youtube.com/watch?v=2h8Fy23XQv0",
+   "id": "2h8Fy23XQv0",
+   "published": "2026-12-21T20:00:14Z",
+   "source": "Stanford Online"
+  }
+ ],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Google DeepMind",
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
