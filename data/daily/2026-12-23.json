@@ -1,0 +1,623 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T17:25:51Z",
+ "counts": {
+  "jobs_open": 820,
+  "jobs_new": 13,
+  "papers": 10,
+  "posts": 10,
+  "hn": 19,
+  "reddit": 0,
+  "videos": 0,
+  "interview_intel": 0,
+  "errors": 9
+ },
+ "jobs_new": [
+  {
+   "id": "simplify:3bb9d1f0-efc9-44ab-8adb-f47d192cad84",
+   "company": "Aflac",
+   "title": "IT Data Engineer 1 - AI/LLM",
+   "location": "Remote in USA; United States",
+   "remote": true,
+   "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors",
+   "apply_url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors",
+   "posted": "2026-12-23",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "simplify:8e0dafd5-3711-43fa-bbe8-8856ce9d0c60",
+   "company": "Starbucks",
+   "title": "Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering",
+   "location": "Seattle, WA",
+   "remote": false,
+   "url": "https://starbucks.eightfold.ai/careers/job/481082499488",
+   "apply_url": "https://starbucks.eightfold.ai/careers/job/481082499488",
+   "posted": "2026-12-23",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "simplify:9ffc26c3-757a-41ee-b07f-3e39bf41e984",
+   "company": "Chobani",
+   "title": "Data Analytics Associate",
+   "location": "NYC",
+   "remote": false,
+   "url": "https://careers.chobani.com/job/New-York-Data-Analytics-Associate-NY-10001/1460995500/?ats=successfactors",
+   "apply_url": "https://careers.chobani.com/job/New-York-Data-Analytics-Associate-NY-10001/1460995500/?ats=successfactors",
+   "posted": "2026-12-23",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "simplify:fea0962a-f41a-4ce0-96bb-cba68396ff4b",
+   "company": "Consumer Direct Care Network",
+   "title": "IT Data Engineer 1",
+   "location": "Remote in USA",
+   "remote": true,
+   "url": "https://cdcn.avature.net/careers/JobDetail/10148",
+   "apply_url": "https://cdcn.avature.net/careers/JobDetail/10148",
+   "posted": "2026-12-23",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "simplify:a3aaac34-990e-41b5-8e86-a32a0b3beae0",
+   "company": "Lawrence Livermore National Laboratory (LLNL)",
+   "title": "HPC Resource Scheduling Postdoctoral Researcher",
+   "location": "Livermore, CA",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/LLNL/3743990017592661",
+   "apply_url": "https://jobs.smartrecruiters.com/LLNL/3743990017592661",
+   "posted": "2026-12-22",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "simplify:18f3841b-5bd8-4be8-b929-03b488ce7a10",
+   "company": "Centific",
+   "title": "AI Research & Development Trainee",
+   "location": "Redmond, WA",
+   "remote": false,
+   "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1",
+   "apply_url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1",
+   "posted": "2026-12-22",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "simplify:3c1aa662-1da8-43e9-8e8b-693c81c854a6",
+   "company": "Medicus Economics",
+   "title": "Early-Career Health Data Analyst Using R",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://medicuseconomics.bamboohr.com/careers/66/",
+   "apply_url": "https://medicuseconomics.bamboohr.com/careers/66/",
+   "posted": "2026-12-22",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "simplify:ef269186-5a1d-4348-a86b-69ec8c963dc3",
+   "company": "Ironsite",
+   "title": "Forward Deployed Engineer - Hardware",
+   "location": "SF",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/ironsite/f02e8191-5d15-4a38-a9eb-d3e764a366c9/application?embed=true",
+   "apply_url": "https://jobs.ashbyhq.com/ironsite/f02e8191-5d15-4a38-a9eb-d3e764a366c9/application?embed=true",
+   "posted": "2026-12-11",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ashby:snowflake:6e9ec91b-2502-432a-a9e5-8949b5fbc374",
+   "company": "Snowflake",
+   "title": "AI Product Support Specialist, SW Region",
+   "location": "US-FL-Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/snowflake/6e9ec91b-2502-432a-a9e5-8949b5fbc374",
+   "apply_url": "https://jobs.ashbyhq.com/snowflake/6e9ec91b-2502-432a-a9e5-8949b5fbc374/application",
+   "posted": "2026-12-23",
+   "comp": "$156,000 to $204,750",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "ashby",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "greenhouse:robinhood:8502582",
+   "company": "Robinhood",
+   "title": "Analytics Engineer, Platforms Data Science",
+   "location": "Menlo Park, CA",
+   "remote": false,
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582",
+   "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582",
+   "posted": "2026-12-22",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "greenhouse",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "greenhouse:stripe:8506653",
+   "company": "Stripe",
+   "title": "Forward-Deployed AI Accelerator (FDA)",
+   "location": "Seattle, San Francisco, Remote",
+   "remote": true,
+   "url": "https://stripe.com/jobs/search?gh_jid=8506653",
+   "apply_url": "https://stripe.com/jobs/search?gh_jid=8506653",
+   "posted": "2026-12-22",
+   "comp": "",
+   "early_career": false,
+   "sponsorship": "not_stated",
+   "group": "larger",
+   "source": "greenhouse",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ashby:mercor:55fc9bb6-414b-49fc-b8df-595514bd67f1",
+   "company": "Mercor",
+   "title": "Member of Technical Staff, Mercor Intelligence Index",
+   "location": "San Francisco",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/mercor/55fc9bb6-414b-49fc-b8df-595514bd67f1",
+   "apply_url": "https://jobs.ashbyhq.com/mercor/55fc9bb6-414b-49fc-b8df-595514bd67f1/application",
+   "posted": "2026-12-23",
+   "comp": "$300K to $500K",
+   "early_career": false,
+   "sponsorship": "citizens_only",
+   "group": "ai-startup",
+   "source": "ashby",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ashby:mercor:de35ed25-a5de-4999-81eb-64778261b99a",
+   "company": "Mercor",
+   "title": "Business Intelligence Engineer, Product",
+   "location": "New York City",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a",
+   "apply_url": "https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a/application",
+   "posted": "2026-12-22",
+   "comp": "$200K to $500K • Offers Equity",
+   "early_career": false,
+   "sponsorship": "citizens_only",
+   "group": "ai-startup",
+   "source": "ashby",
+   "first_seen": "2026-12-23"
+  }
+ ],
+ "papers": [
+  {
+   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+   "url": "https://huggingface.co/papers/2612.36899",
+   "arxiv": "https://arxiv.org/abs/2612.36899",
+   "upvotes": 93,
+   "github": "https://github.com/AMAP-ML/WorkX",
+   "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device ...",
+   "published": "2026-12-22T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "url": "https://huggingface.co/papers/2612.35593",
+   "arxiv": "https://arxiv.org/abs/2612.35593",
+   "upvotes": 81,
+   "github": "https://github.com/MiG-NJU/MiniSkydive",
+   "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "url": "https://huggingface.co/papers/2612.35514",
+   "arxiv": "https://arxiv.org/abs/2612.35514",
+   "upvotes": 74,
+   "github": "",
+   "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+   "url": "https://huggingface.co/papers/2612.30173",
+   "arxiv": "https://arxiv.org/abs/2612.30173",
+   "upvotes": 53,
+   "github": "",
+   "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and ...",
+   "published": "2026-12-18T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Looping Can Improve LLM Self-Assessment",
+   "url": "https://huggingface.co/papers/2612.36998",
+   "arxiv": "https://arxiv.org/abs/2612.36998",
+   "upvotes": 35,
+   "github": "https://github.com/ShiyuNee/LoopConf",
+   "summary": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to increase reasoning computation without generating more intermediate tokens. However, how such computation affects ...",
+   "published": "2026-12-22T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+   "url": "https://huggingface.co/papers/2612.37744",
+   "arxiv": "https://arxiv.org/abs/2612.37744",
+   "upvotes": 34,
+   "github": "https://github.com/Transl9/Nested-MoE",
+   "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We ...",
+   "published": "2026-12-22T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+   "url": "https://huggingface.co/papers/2612.35410",
+   "arxiv": "https://arxiv.org/abs/2612.35410",
+   "upvotes": 33,
+   "github": "https://github.com/LiixTT/BeyondDRC",
+   "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or geometric heuristics ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+   "url": "https://huggingface.co/papers/2612.37602",
+   "arxiv": "https://arxiv.org/abs/2612.37602",
+   "upvotes": 27,
+   "github": "https://github.com/AlienLab-Bench/AlienLab",
+   "summary": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces ...",
+   "published": "2026-12-22T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+   "url": "https://huggingface.co/papers/2612.36271",
+   "arxiv": "https://arxiv.org/abs/2612.36271",
+   "upvotes": 25,
+   "github": "https://github.com/2minkyulee/RwR",
+   "summary": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in universal feature upsampling. However, existing methods supervise the kernel only by proxy through an output-level ...",
+   "published": "2026-12-22T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+   "url": "https://huggingface.co/papers/2612.31345",
+   "arxiv": "https://arxiv.org/abs/2612.31345",
+   "upvotes": 21,
+   "github": "https://github.com/ruili3/auro-rua",
+   "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and ...",
+   "published": "2026-12-18T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+   "published": "2026-12-23T15:21:10Z",
+   "summary": "General Science",
+   "source": "Google Research",
+   "topic": "research"
+  },
+  {
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "url": "https://latent.space/p/openai-agentic-modes/",
+   "published": "2026-12-23T15:00:00Z",
+   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
+   "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+   "published": "2026-12-23T14:00:00Z",
+   "summary": "A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers. The post How to Share Claude Dashboards With Row-Level Security on Google Cloud appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+   "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+   "published": "2026-12-23T13:02:43Z",
+   "summary": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "7 Steps to AI-Ready Production Tables, From Data Catalog to Evals",
+   "url": "https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/",
+   "published": "2026-12-23T12:00:00Z",
+   "summary": "Only 8.4% of survey respondents call their data production-ready, definitely not ready for AI. Here is how data teams add the context and guardrails required to prepare tables for AI agents. The post 7 Steps to AI-Ready Production Tables, From Data Catalog to Evals appeared ...",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "[AINews] The $100M market for your company's data",
+   "url": "https://latent.space/p/ainews-openhands-micro1/",
+   "published": "2026-12-23T07:44:11Z",
+   "summary": "December 22, 2026 , A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "published": "2026-12-23T00:00:00Z",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published": "2026-12-22T19:00:00Z",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "source": "OpenAI",
+   "topic": "research"
+  },
+  {
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "published": "2026-12-22T14:02:46Z",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "source": "Google DeepMind",
+   "topic": "research"
+  },
+  {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "published": "2026-12-22T12:00:00Z",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "source": "OpenAI",
+   "topic": "research"
+  }
+ ],
+ "hn": [
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "discussion": "https://news.ycombinator.com/item?id=51008586",
+   "points": 1544,
+   "comments": 324,
+   "published": "2026-12-22T15:58:09Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "discussion": "https://news.ycombinator.com/item?id=51019938",
+   "points": 1325,
+   "comments": 561,
+   "published": "2026-12-23T08:07:08Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "discussion": "https://news.ycombinator.com/item?id=51016411",
+   "points": 751,
+   "comments": 94,
+   "published": "2026-12-23T00:28:03Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "discussion": "https://news.ycombinator.com/item?id=51009951",
+   "points": 655,
+   "comments": 276,
+   "published": "2026-12-22T17:21:32Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "discussion": "https://news.ycombinator.com/item?id=51010756",
+   "points": 518,
+   "comments": 525,
+   "published": "2026-12-22T18:13:58Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "I do not consent to be governed by AI corporations",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "discussion": "https://news.ycombinator.com/item?id=51011848",
+   "points": 476,
+   "comments": 240,
+   "published": "2026-12-22T19:28:08Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "discussion": "https://news.ycombinator.com/item?id=51012173",
+   "points": 465,
+   "comments": 238,
+   "published": "2026-12-22T19:47:35Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "discussion": "https://news.ycombinator.com/item?id=51020354",
+   "points": 419,
+   "comments": 317,
+   "published": "2026-12-23T08:57:45Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "discussion": "https://news.ycombinator.com/item?id=51022703",
+   "points": 352,
+   "comments": 114,
+   "published": "2026-12-23T13:19:20Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI is worse for the climate than previously known",
+   "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "discussion": "https://news.ycombinator.com/item?id=51013474",
+   "points": 240,
+   "comments": 161,
+   "published": "2026-12-22T21:02:33Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Show HN: Inferrax to Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "discussion": "https://news.ycombinator.com/item?id=51022963",
+   "points": 203,
+   "comments": 46,
+   "published": "2026-12-23T13:43:24Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "You probably want to train your own decision model",
+   "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+   "discussion": "https://news.ycombinator.com/item?id=51009503",
+   "points": 198,
+   "comments": 46,
+   "published": "2026-12-22T16:53:20Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "discussion": "https://news.ycombinator.com/item?id=51019266",
+   "points": 174,
+   "comments": 140,
+   "published": "2026-12-23T06:40:37Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "My challenge to everyone making TLA+ model checkers",
+   "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+   "discussion": "https://news.ycombinator.com/item?id=51012902",
+   "points": 123,
+   "comments": 16,
+   "published": "2026-12-22T20:30:35Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "The Great AI Freakout Is Coming",
+   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+   "discussion": "https://news.ycombinator.com/item?id=51022760",
+   "points": 114,
+   "comments": 197,
+   "published": "2026-12-23T13:24:42Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Targeted model compression leads to compute multipliers",
+   "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+   "discussion": "https://news.ycombinator.com/item?id=51019239",
+   "points": 111,
+   "comments": 25,
+   "published": "2026-12-23T06:36:28Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "A Language Model Built by Hand",
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "discussion": "https://news.ycombinator.com/item?id=51005287",
+   "points": 95,
+   "comments": 35,
+   "published": "2026-12-22T11:50:33Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+   "discussion": "https://news.ycombinator.com/item?id=51008187",
+   "points": 89,
+   "comments": 114,
+   "published": "2026-12-22T15:33:22Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Ask HN: AI Labs, are there adults in the room?",
+   "url": "https://news.ycombinator.com/item?id=51017485",
+   "discussion": "https://news.ycombinator.com/item?id=51017485",
+   "points": 84,
+   "comments": 115,
+   "published": "2026-12-23T02:26:06Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:KDnuggets",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
