@@ -1,0 +1,404 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T17:15:36Z",
+ "counts": {
+  "jobs_open": 829,
+  "jobs_new": 12,
+  "papers": 10,
+  "posts": 2,
+  "hn": 4,
+  "reddit": 0,
+  "videos": 0,
+  "interview_intel": 0,
+  "errors": 8
+ },
+ "jobs_new": [
+  {
+   "id": "simplify:b5cf47bb-c128-4437-ba97-5f20a61c250f",
+   "company": "Robertson, Anschutz, Schneid, Crane & Partners",
+   "title": "Entry Level Operations Support",
+   "location": "Westbury, NY",
+   "remote": false,
+   "url": "https://ats.rippling.com/raslegalgroup/jobs/4a31e9e5-93fa-41aa-831d-07a188939df0",
+   "apply_url": "https://ats.rippling.com/raslegalgroup/jobs/4a31e9e5-93fa-41aa-831d-07a188939df0",
+   "posted": "2026-12-25",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "simplify:7dc6ab08-3495-478a-91db-dd599e37b704",
+   "company": "Stanford University",
+   "title": "Predoctoral Research Fellow",
+   "location": "Stanford, CA",
+   "remote": false,
+   "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201190",
+   "apply_url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201190",
+   "posted": "2026-12-25",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "simplify:41c8c5bb-c67f-4195-b2bc-2ff49f502a20",
+   "company": "Stanford University",
+   "title": "Research Data Analyst",
+   "location": "Washington, DC; Stanford, CA",
+   "remote": false,
+   "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819",
+   "apply_url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201819",
+   "posted": "2026-12-25",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "simplify:b834bb52-72c2-420b-a033-e2403b06f83a",
+   "company": "University of Redlands",
+   "title": "Data Analyst - Inland Empire Mental Health Training & Integration Center",
+   "location": "Redlands, CA",
+   "remote": false,
+   "url": "https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c",
+   "apply_url": "https://recruiting2.ultipro.com/uni1089uor/JobBoard/6af23b67-9dd3-4a6a-bda1-676b92a4fcb4/OpportunityDetail?opportunityId=d07f31ad-1d7f-4bcf-a763-786f2238a42c",
+   "posted": "2026-12-25",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "simplify:e1f5843a-198d-4989-888c-57a06d63984b",
+   "company": "Ipsos",
+   "title": "Research Analyst - Online Communities",
+   "location": "Chicago, IL; NYC; Cincinnati, OH",
+   "remote": false,
+   "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9682",
+   "apply_url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9682",
+   "posted": "2026-12-25",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "simplify:f6d401be-69be-4b1a-8831-faa41d81fe6d",
+   "company": "Ipsos",
+   "title": "Research Analyst - Global Modeling Unit",
+   "location": "Chicago, IL; Culver City, CA",
+   "remote": false,
+   "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9409",
+   "apply_url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9409",
+   "posted": "2026-12-25",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "simplify:c595e701-87d4-4315-a87c-20c02a7ab7f8",
+   "company": "Ipsos",
+   "title": "Research Analyst",
+   "location": "Washington, DC; Chicago, IL; Troy, MI; Norwalk, CT; NYC; Cincinnati, OH",
+   "remote": false,
+   "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10325",
+   "apply_url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10325",
+   "posted": "2026-12-25",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "simplify:ec550811-96d6-4699-8647-9e87c207e2ce",
+   "company": "IBM",
+   "title": "Associate Data Engineer - AI & Analytics",
+   "location": "Buffalo, NY",
+   "remote": false,
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129429",
+   "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129429",
+   "posted": "2026-12-25",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "simplify:9d550a03-7d42-47b0-b6c3-6f93eed15f8b",
+   "company": "IBM",
+   "title": "Research Scientist",
+   "location": "Chicago, IL",
+   "remote": false,
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149735",
+   "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149735",
+   "posted": "2026-12-25",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "simplify:bdeba13b-aa8d-4af7-abf8-aef3f32af4df",
+   "company": "Veregy",
+   "title": "Energy Engineer",
+   "location": "Hoffman Estates, IL",
+   "remote": false,
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5bf927d-75b0-4e6e-8d59-de5517866227&jobId=9201302533317_48&requisitionId=9201302533317_48",
+   "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5bf927d-75b0-4e6e-8d59-de5517866227&jobId=9201302533317_48&requisitionId=9201302533317_48",
+   "posted": "2026-12-25",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "simplify:f6654a77-b51c-496f-b98b-f9864688b6a7",
+   "company": "Amazon",
+   "title": "Software Development Engineer - Machine Learning/Automated Reasoning",
+   "location": "Seattle, WA; Arlington County, Arlington, VA; NYC; Bellevue, WA; Sunnyvale, CA",
+   "remote": false,
+   "url": "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+   "apply_url": "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+   "posted": "2026-12-24",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "simplify:d1a1fbb9-6a31-4696-a611-118747c6cc36",
+   "company": "Gainwell Technologies",
+   "title": "Early Career Business Analyst",
+   "location": "Remote in USA",
+   "remote": true,
+   "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors",
+   "apply_url": "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors",
+   "posted": "2026-12-24",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-25"
+  }
+ ],
+ "papers": [
+  {
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "url": "https://huggingface.co/papers/2612.41291",
+   "arxiv": "https://arxiv.org/abs/2612.41291",
+   "upvotes": 91,
+   "github": "https://github.com/suyoumo/3DGameAgentBench",
+   "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "url": "https://huggingface.co/papers/2612.31967",
+   "arxiv": "https://arxiv.org/abs/2612.31967",
+   "upvotes": 77,
+   "github": "https://github.com/NoetixAI/awesome-org-agi",
+   "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+   "url": "https://huggingface.co/papers/2612.32186",
+   "arxiv": "https://arxiv.org/abs/2612.32186",
+   "upvotes": 71,
+   "github": "",
+   "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared ...",
+   "published": "2026-12-19T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "url": "https://huggingface.co/papers/2612.39353",
+   "arxiv": "https://arxiv.org/abs/2612.39353",
+   "upvotes": 47,
+   "github": "https://github.com/biuboomc/Multivac-RSI",
+   "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting ...",
+   "published": "2026-12-23T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+   "url": "https://huggingface.co/papers/2612.39578",
+   "arxiv": "https://arxiv.org/abs/2612.39578",
+   "upvotes": 36,
+   "github": "https://github.com/YuxueYang1204/WorldVerse",
+   "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile ...",
+   "published": "2026-12-23T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "url": "https://huggingface.co/papers/2612.41368",
+   "arxiv": "https://arxiv.org/abs/2612.41368",
+   "upvotes": 30,
+   "github": "",
+   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "url": "https://huggingface.co/papers/2612.35524",
+   "arxiv": "https://arxiv.org/abs/2612.35524",
+   "upvotes": 30,
+   "github": "https://github.com/Omni-Verses/Omni-Agent",
+   "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "url": "https://huggingface.co/papers/2612.38897",
+   "arxiv": "https://arxiv.org/abs/2612.38897",
+   "upvotes": 29,
+   "github": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+   "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify ...",
+   "published": "2026-12-23T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "url": "https://huggingface.co/papers/2612.41443",
+   "arxiv": "https://arxiv.org/abs/2612.41443",
+   "upvotes": 24,
+   "github": "https://github.com/Enderfga/PixRenderer",
+   "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "arxiv": "https://arxiv.org/abs/2612.41450",
+   "upvotes": 23,
+   "github": "https://github.com/AgentExams/RSIBench",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
+   "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
+   "published": "2026-12-25T12:00:00Z",
+   "summary": "Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub. The post 4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "The Death of Human Code Review? , Greptile CEO Daksh Gupta",
+   "url": "https://latent.space/p/greptile/",
+   "published": "2026-12-24T19:22:22Z",
+   "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  }
+ ],
+ "hn": [
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "discussion": "https://news.ycombinator.com/item?id=51036170",
+   "points": 1253,
+   "comments": 748,
+   "published": "2026-12-24T11:33:09Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "discussion": "https://news.ycombinator.com/item?id=51046440",
+   "points": 1241,
+   "comments": 374,
+   "published": "2026-12-25T05:34:38Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Zerotier Data Security Incident",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "discussion": "https://news.ycombinator.com/item?id=51045551",
+   "points": 178,
+   "comments": 66,
+   "published": "2026-12-25T02:49:27Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "discussion": "https://news.ycombinator.com/item?id=51039208",
+   "points": 133,
+   "comments": 129,
+   "published": "2026-12-24T15:58:39Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
