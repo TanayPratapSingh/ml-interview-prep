@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T16:28:49Z",
- "count": 852,
+ "generated_at": "2026-12-27T17:00:07Z",
+ "count": 858,
  "jobs": [
   {
    "id": "ashby:hud:5e86e5e2-6b0a-41fd-b186-631b267a9cb6",
@@ -305,6 +305,54 @@
    "group": "new-grad-list",
    "source": "simplify",
    "first_seen": "2026-12-26"
+  },
+  {
+   "id": "simplify:94b678d9-2028-4be3-8f24-483ab9545329",
+   "company": "Wilson Daniels",
+   "title": "BI Analyst",
+   "location": "NYC",
+   "remote": false,
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68fe538780190088d7efd0b19&id=8a7885aca1f5f45201a232efe60734c0",
+   "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68fe538780190088d7efd0b19&id=8a7885aca1f5f45201a232efe60734c0",
+   "posted": "2026-12-26",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "simplify:3202d339-5750-4f17-849b-9f9bca3bcd8c",
+   "company": "Houston Rockets",
+   "title": "Analyst",
+   "location": "Houston, TX",
+   "remote": false,
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c689b7fbd50189ffa65b61208d&id=8a78839ea1ccddec01a1d5c2726b1dad",
+   "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c689b7fbd50189ffa65b61208d&id=8a78839ea1ccddec01a1d5c2726b1dad",
+   "posted": "2026-12-26",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "simplify:239f47b2-00ac-41d1-b7a7-e7c8f9b28daf",
+   "company": "Lumen Technologies",
+   "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
+   "location": "Remote in USA",
+   "remote": true,
+   "url": "https://lumen.eightfold.ai/careers/job/1133917583857",
+   "apply_url": "https://lumen.eightfold.ai/careers/job/1133917583857",
+   "posted": "2026-12-26",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-27"
   },
   {
    "id": "simplify:7dc6ab08-3495-478a-91db-dd599e37b704",
@@ -977,6 +1025,22 @@
    "group": "new-grad-list",
    "source": "simplify",
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "simplify:9e256c90-be07-421b-aa50-49e981a34337",
+   "company": "Fulton County, Georgia",
+   "title": "Geospatial Systems Analyst 1",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "url": "https://www.governmentjobs.com/careers/fulton/jobs/5587689-0",
+   "apply_url": "https://www.governmentjobs.com/careers/fulton/jobs/5587689-0",
+   "posted": "2026-12-21",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-27"
   },
   {
    "id": "simplify:5a3d0683-c5d9-4245-ae1c-b2dc51f6913b",
@@ -1971,6 +2035,22 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "simplify:b8618412-ff44-4704-879f-31df3bdeb61e",
+   "company": "United Airlines",
+   "title": "Associate Analyst - Operations Performance & Analytics",
+   "location": "Chicago, IL",
+   "remote": false,
+   "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108",
+   "apply_url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108",
+   "posted": "2026-12-14",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-27"
+  },
+  {
    "id": "simplify:d1581ef1-7c94-4a8c-a443-9ed14d3b3953",
    "company": "Persona AI",
    "title": "Engineer 1 - Perception",
@@ -2225,6 +2305,22 @@
    "group": "new-grad-list",
    "source": "simplify",
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "simplify:07a6dadf-9fcd-4962-9091-51e272747dc6",
+   "company": "Booyah",
+   "title": "Junior Data Analyst",
+   "location": "Denver, CO",
+   "remote": false,
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/fd6a67236d41488f8977cbded09126d2/jobs/149836",
+   "apply_url": "https://www.paycomonline.net/v4/ats/web.php/portal/fd6a67236d41488f8977cbded09126d2/jobs/149836",
+   "posted": "2026-12-10",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-27"
   },
   {
    "id": "simplify:ca598492-1a7f-4950-86ca-7943affc6046",

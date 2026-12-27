@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T17:00:07Z",
+ "counts": {
+  "jobs_open": 858,
+  "jobs_new": 5,
+  "papers": 10,
+  "posts": 2,
+  "hn": 10,
+  "reddit": 0,
+  "videos": 0,
+  "interview_intel": 0,
+  "errors": 9
+ },
+ "jobs_new": [
+  {
+   "id": "simplify:94b678d9-2028-4be3-8f24-483ab9545329",
+   "company": "Wilson Daniels",
+   "title": "BI Analyst",
+   "location": "NYC",
+   "remote": false,
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68fe538780190088d7efd0b19&id=8a7885aca1f5f45201a232efe60734c0",
+   "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68fe538780190088d7efd0b19&id=8a7885aca1f5f45201a232efe60734c0",
+   "posted": "2026-12-26",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "simplify:3202d339-5750-4f17-849b-9f9bca3bcd8c",
+   "company": "Houston Rockets",
+   "title": "Analyst",
+   "location": "Houston, TX",
+   "remote": false,
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c689b7fbd50189ffa65b61208d&id=8a78839ea1ccddec01a1d5c2726b1dad",
+   "apply_url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c689b7fbd50189ffa65b61208d&id=8a78839ea1ccddec01a1d5c2726b1dad",
+   "posted": "2026-12-26",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "simplify:239f47b2-00ac-41d1-b7a7-e7c8f9b28daf",
+   "company": "Lumen Technologies",
+   "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
+   "location": "Remote in USA",
+   "remote": true,
+   "url": "https://lumen.eightfold.ai/careers/job/1133917583857",
+   "apply_url": "https://lumen.eightfold.ai/careers/job/1133917583857",
+   "posted": "2026-12-26",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "simplify:9e256c90-be07-421b-aa50-49e981a34337",
+   "company": "Fulton County, Georgia",
+   "title": "Geospatial Systems Analyst 1",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "url": "https://www.governmentjobs.com/careers/fulton/jobs/5587689-0",
+   "apply_url": "https://www.governmentjobs.com/careers/fulton/jobs/5587689-0",
+   "posted": "2026-12-21",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "simplify:b8618412-ff44-4704-879f-31df3bdeb61e",
+   "company": "United Airlines",
+   "title": "Associate Analyst - Operations Performance & Analytics",
+   "location": "Chicago, IL",
+   "remote": false,
+   "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108",
+   "apply_url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108",
+   "posted": "2026-12-14",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-27"
+  }
+ ],
+ "papers": [
+  {
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "url": "https://huggingface.co/papers/2612.41291",
+   "arxiv": "https://arxiv.org/abs/2612.41291",
+   "upvotes": 228,
+   "github": "https://github.com/suyoumo/3DGameAgentBench",
+   "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "arxiv": "https://arxiv.org/abs/2612.41450",
+   "upvotes": 186,
+   "github": "https://github.com/AgentExams/RSIBench",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+   "url": "https://huggingface.co/papers/2612.32186",
+   "arxiv": "https://arxiv.org/abs/2612.32186",
+   "upvotes": 78,
+   "github": "",
+   "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared ...",
+   "published": "2026-12-19T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "url": "https://huggingface.co/papers/2612.35524",
+   "arxiv": "https://arxiv.org/abs/2612.35524",
+   "upvotes": 68,
+   "github": "https://github.com/Omni-Verses/Omni-Agent",
+   "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "url": "https://huggingface.co/papers/2612.31967",
+   "arxiv": "https://arxiv.org/abs/2612.31967",
+   "upvotes": 60,
+   "github": "https://github.com/NoetixAI/awesome-org-agi",
+   "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "url": "https://huggingface.co/papers/2612.39353",
+   "arxiv": "https://arxiv.org/abs/2612.39353",
+   "upvotes": 48,
+   "github": "https://github.com/biuboomc/Multivac-RSI",
+   "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting ...",
+   "published": "2026-12-23T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+   "url": "https://huggingface.co/papers/2612.39578",
+   "arxiv": "https://arxiv.org/abs/2612.39578",
+   "upvotes": 37,
+   "github": "https://github.com/YuxueYang1204/WorldVerse",
+   "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile ...",
+   "published": "2026-12-23T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "url": "https://huggingface.co/papers/2612.41443",
+   "arxiv": "https://arxiv.org/abs/2612.41443",
+   "upvotes": 35,
+   "github": "https://github.com/Enderfga/PixRenderer",
+   "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "url": "https://huggingface.co/papers/2612.41368",
+   "arxiv": "https://arxiv.org/abs/2612.41368",
+   "upvotes": 34,
+   "github": "",
+   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "url": "https://huggingface.co/papers/2612.38897",
+   "arxiv": "https://arxiv.org/abs/2612.38897",
+   "upvotes": 32,
+   "github": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+   "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify ...",
+   "published": "2026-12-23T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+   "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
+   "published": "2026-12-27T12:24:00Z",
+   "summary": "A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through. The post Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox ...",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "Do AI Models Know When They’re Cheating? , Daniel Balsam, Goodfire CTO",
+   "url": "https://latent.space/p/goodfire-2/",
+   "published": "2026-12-26T23:44:20Z",
+   "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” , Daniel Balsam A coding agent recognizes a b...",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  }
+ ],
+ "hn": [
+  {
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "discussion": "https://news.ycombinator.com/item?id=51062875",
+   "points": 1130,
+   "comments": 441,
+   "published": "2026-12-26T16:19:19Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "discussion": "https://news.ycombinator.com/item?id=51072023",
+   "points": 336,
+   "comments": 199,
+   "published": "2026-12-27T09:16:39Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Lost our home in Georgia to eminent domain for a data center",
+   "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+   "discussion": "https://news.ycombinator.com/item?id=51060623",
+   "points": 329,
+   "comments": 353,
+   "published": "2026-12-26T13:05:59Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "discussion": "https://news.ycombinator.com/item?id=51062008",
+   "points": 268,
+   "comments": 147,
+   "published": "2026-12-26T15:20:23Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "discussion": "https://news.ycombinator.com/item?id=51062125",
+   "points": 243,
+   "comments": 158,
+   "published": "2026-12-26T15:29:30Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "discussion": "https://news.ycombinator.com/item?id=51063812",
+   "points": 203,
+   "comments": 323,
+   "published": "2026-12-26T17:23:59Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "US bill would require identity checks to download certain AI models",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "discussion": "https://news.ycombinator.com/item?id=51068225",
+   "points": 132,
+   "comments": 72,
+   "published": "2026-12-26T23:38:35Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Nvidia's AI chips use 6 to 9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "discussion": "https://news.ycombinator.com/item?id=51073598",
+   "points": 124,
+   "comments": 68,
+   "published": "2026-12-27T13:29:24Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "discussion": "https://news.ycombinator.com/item?id=51070459",
+   "points": 102,
+   "comments": 53,
+   "published": "2026-12-27T04:46:00Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "discussion": "https://news.ycombinator.com/item?id=51074534",
+   "points": 91,
+   "comments": 105,
+   "published": "2026-12-27T15:01:07Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Google DeepMind",
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ]
+}
