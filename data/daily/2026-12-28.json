@@ -1,0 +1,465 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T20:53:35Z",
+ "counts": {
+  "jobs_open": 862,
+  "jobs_new": 7,
+  "papers": 10,
+  "posts": 8,
+  "hn": 13,
+  "reddit": 0,
+  "videos": 1,
+  "interview_intel": 0,
+  "errors": 9
+ },
+ "jobs_new": [
+  {
+   "id": "simplify:cd720946-63c7-46fd-8359-1d238781646c",
+   "company": "IBM",
+   "title": "Research Scientist - AI foundations",
+   "location": "Cambridge, MA",
+   "remote": false,
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303",
+   "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303",
+   "posted": "2026-12-28",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "simplify:61fadc99-6f96-4e9f-85fa-70222348d8c9",
+   "company": "Wash U",
+   "title": "Data Analyst - Nephrology",
+   "location": "Remote in USA",
+   "remote": true,
+   "url": "https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270",
+   "apply_url": "https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270",
+   "posted": "2026-12-28",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "simplify:0bbb1835-5ae7-4caf-a2e9-14e850eef9a8",
+   "company": "Boehringer Ingelheim",
+   "title": "Postdoctoral Research Fellow - Applied Biostatistics, Clinical Trial Simulation",
+   "location": "Remote in USA",
+   "remote": true,
+   "url": "https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Post-Doctoral-Medical-Fellow-Applied-Biostatistics,-Clinical-Trial-Simulation-Unit/1372307233/?ats=successfactors",
+   "apply_url": "https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Post-Doctoral-Medical-Fellow-Applied-Biostatistics,-Clinical-Trial-Simulation-Unit/1372307233/?ats=successfactors",
+   "posted": "2026-12-28",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "simplify:1cf65dd6-d5bc-47ea-a7b2-3b4095ae33e6",
+   "company": "Texas Health and Human Services",
+   "title": "Quality Assurance Specialist",
+   "location": "Austin, TX",
+   "remote": false,
+   "url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Quality-Assurance-Specialist-TX-78756/1460546100/?ats=successfactors",
+   "apply_url": "https://careers.hhs.texas.gov/dshsjobs/job/AUSTIN-Quality-Assurance-Specialist-TX-78756/1460546100/?ats=successfactors",
+   "posted": "2026-12-28",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "simplify:3e805774-7e12-4e9a-88a3-48c7c1b8acd7",
+   "company": "Texas Health and Human Services",
+   "title": "Reimbursement Analyst 1",
+   "location": "Austin, TX",
+   "remote": false,
+   "url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Reimbursement-Analyst-I-TX-78751/1425940000/?ats=successfactors",
+   "apply_url": "https://careers.hhs.texas.gov/hhscjobs/job/AUSTIN-Reimbursement-Analyst-I-TX-78751/1425940000/?ats=successfactors",
+   "posted": "2026-12-28",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "simplify:b524ef8e-db19-4a85-9574-2e9f3705995c",
+   "company": "Southern Glazer's Wine & Spirits",
+   "title": "NextGen OneTech Program - AI & Data",
+   "location": "Miami, FL",
+   "remote": false,
+   "url": "https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors",
+   "apply_url": "https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors",
+   "posted": "2026-12-28",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "simplify:feeffa07-f0ca-4e5e-b96f-c807a6f78f74",
+   "company": "Advantest",
+   "title": "AI Automation/Applications Engineer - EDA to ATE Conversion",
+   "location": "San Jose, CA",
+   "remote": false,
+   "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200",
+   "apply_url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001224596200",
+   "posted": "2026-12-27",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-28"
+  }
+ ],
+ "papers": [
+  {
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "url": "https://huggingface.co/papers/2612.41456",
+   "arxiv": "https://arxiv.org/abs/2612.41456",
+   "upvotes": 83,
+   "github": "https://github.com/H-EmbodVis/Uspace",
+   "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "url": "https://huggingface.co/papers/2612.34357",
+   "arxiv": "https://arxiv.org/abs/2612.34357",
+   "upvotes": 52,
+   "github": "https://github.com/AMAP-ML/ASM",
+   "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "url": "https://huggingface.co/papers/2612.37610",
+   "arxiv": "https://arxiv.org/abs/2612.37610",
+   "upvotes": 30,
+   "github": "",
+   "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising ...",
+   "published": "2026-12-23T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+   "url": "https://huggingface.co/papers/2612.39241",
+   "arxiv": "https://arxiv.org/abs/2612.39241",
+   "upvotes": 15,
+   "github": "https://github.com/uiuc-focal-lab/steergen",
+   "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often ...",
+   "published": "2026-12-23T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+   "url": "https://huggingface.co/papers/2612.41334",
+   "arxiv": "https://arxiv.org/abs/2612.41334",
+   "upvotes": 14,
+   "github": "https://github.com/FreedomIntelligence/NumericBridge",
+   "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+   "url": "https://huggingface.co/papers/2612.27098",
+   "arxiv": "https://arxiv.org/abs/2612.27098",
+   "upvotes": 12,
+   "github": "https://github.com/Skywalker-yqz/SkydiveDuo",
+   "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and ...",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "url": "https://huggingface.co/papers/2612.40783",
+   "arxiv": "https://arxiv.org/abs/2612.40783",
+   "upvotes": 10,
+   "github": "",
+   "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw ...",
+   "published": "2026-12-24T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "url": "https://huggingface.co/papers/2612.37545",
+   "arxiv": "https://arxiv.org/abs/2612.37545",
+   "upvotes": 9,
+   "github": "https://github.com/Rhine-AI-Lab/basil",
+   "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion ...",
+   "published": "2026-12-22T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+   "url": "https://huggingface.co/papers/2612.40074",
+   "arxiv": "https://arxiv.org/abs/2612.40074",
+   "upvotes": 9,
+   "github": "https://github.com/kkt94/trait-meaning",
+   "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The ...",
+   "published": "2026-12-23T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+   "url": "https://huggingface.co/papers/2612.37753",
+   "arxiv": "https://arxiv.org/abs/2612.37753",
+   "upvotes": 5,
+   "github": "https://github.com/UniVA-Verse/Univa-Skill",
+   "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production ...",
+   "published": "2026-12-22T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "Astryx: Building a Design System With the Community",
+   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+   "published": "2026-12-28T17:00:17Z",
+   "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since ...",
+   "source": "Meta Engineering",
+   "topic": "systems"
+  },
+  {
+   "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+   "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+   "published": "2026-12-28T16:47:45Z",
+   "summary": "",
+   "source": "Netflix TechBlog",
+   "topic": "systems"
+  },
+  {
+   "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+   "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+   "published": "2026-12-28T16:01:03Z",
+   "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "url": "https://latent.space/p/ai-media-2026/",
+   "published": "2026-12-28T15:00:00Z",
+   "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
+   "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
+   "published": "2026-12-28T14:36:00Z",
+   "summary": "I tested GPT-6 Luna, Claude Haiku 5.5, Mistral 5 Nano and ten other models on extracting structured data from documents. The post Extraction Models vs. Cheap LLMs: What You Get for the Lower Price appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+   "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+   "published": "2026-12-28T13:02:52Z",
+   "summary": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+   "source": "Lenny's Newsletter",
+   "topic": "product"
+  },
+  {
+   "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
+   "url": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
+   "published": "2026-12-28T13:00:00Z",
+   "summary": "Compare Langfuse, Opik, OpenLLMetry, MLflow Tracing and Laminar for tracing, evaluating and self-hosting AI agents, with the same example agent instrumented in each so you can pick the right one for your stack.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+   "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/",
+   "published": "2026-12-28T12:00:00Z",
+   "summary": "All 143 tied scores went to Document.md, so failing a 5.0 cuts its pass rate by 23.5 points while the ChatGPT-named file holds at 25%. The post One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117 appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  }
+ ],
+ "hn": [
+  {
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "discussion": "https://news.ycombinator.com/item?id=51080837",
+   "points": 2585,
+   "comments": 701,
+   "published": "2026-12-28T02:32:15Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "discussion": "https://news.ycombinator.com/item?id=51079241",
+   "points": 572,
+   "comments": 413,
+   "published": "2026-12-27T23:05:55Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "SomebodyGPT to Humans Replace AI",
+   "url": "https://somebodygpt.com/",
+   "discussion": "https://news.ycombinator.com/item?id=51086663",
+   "points": 356,
+   "comments": 165,
+   "published": "2026-12-28T12:39:41Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "discussion": "https://news.ycombinator.com/item?id=51080871",
+   "points": 330,
+   "comments": 106,
+   "published": "2026-12-28T02:37:09Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "discussion": "https://news.ycombinator.com/item?id=51074580",
+   "points": 296,
+   "comments": 139,
+   "published": "2026-12-27T15:05:27Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "discussion": "https://news.ycombinator.com/item?id=51077249",
+   "points": 235,
+   "comments": 161,
+   "published": "2026-12-27T19:28:49Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "discussion": "https://news.ycombinator.com/item?id=51074534",
+   "points": 183,
+   "comments": 216,
+   "published": "2026-12-27T15:01:07Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "discussion": "https://news.ycombinator.com/item?id=51079804",
+   "points": 178,
+   "comments": 141,
+   "published": "2026-12-28T00:19:36Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "discussion": "https://news.ycombinator.com/item?id=51080089",
+   "points": 157,
+   "comments": 9,
+   "published": "2026-12-28T01:04:18Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "discussion": "https://news.ycombinator.com/item?id=51079731",
+   "points": 154,
+   "comments": 4,
+   "published": "2026-12-28T00:07:54Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Things AI won't do in 2027",
+   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "discussion": "https://news.ycombinator.com/item?id=51077159",
+   "points": 115,
+   "comments": 101,
+   "published": "2026-12-27T19:18:59Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "url": "https://echo.ls/smb1-ace/",
+   "discussion": "https://news.ycombinator.com/item?id=51079811",
+   "points": 109,
+   "comments": 30,
+   "published": "2026-12-28T00:21:13Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "discussion": "https://news.ycombinator.com/item?id=51091536",
+   "points": 91,
+   "comments": 17,
+   "published": "2026-12-28T18:06:20Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [
+  {
+   "title": "Transformers & Diffusion LLMs: Where Language and Vision AI Meet | Afshine & Shervine Amidi",
+   "url": "https://www.youtube.com/watch?v=1ifRzXa_i9A",
+   "id": "1ifRzXa_i9A",
+   "published": "2026-12-28T18:00:15Z",
+   "source": "Stanford Online"
+  }
+ ],
+ "interview_intel": [],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Google DeepMind",
+   "error": "not well-formed (invalid token): line 1, column 0"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
