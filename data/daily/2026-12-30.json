@@ -1,0 +1,446 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T21:37:17Z",
+ "counts": {
+  "jobs_open": 859,
+  "jobs_new": 6,
+  "papers": 10,
+  "posts": 8,
+  "hn": 12,
+  "reddit": 0,
+  "videos": 1,
+  "interview_intel": 1,
+  "errors": 8
+ },
+ "jobs_new": [
+  {
+   "id": "simplify:9a14fd93-fd38-4aef-b16a-1ab877ceb461",
+   "company": "Loop",
+   "title": "AI Software Engineer New Grad",
+   "location": "Chicago, IL",
+   "remote": false,
+   "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+   "apply_url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+   "posted": "2026-12-30",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "simplify:49c90d69-2644-4296-82a1-3983564973b7",
+   "company": "Loop",
+   "title": "AI Software Engineer New Grad",
+   "location": "SF",
+   "remote": false,
+   "url": "https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+   "apply_url": "https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+   "posted": "2026-12-30",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "simplify:27871362-11f9-4c55-9985-92178f11b1a3",
+   "company": "Loop",
+   "title": "AI Software Engineer New Grad",
+   "location": "NYC",
+   "remote": false,
+   "url": "https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+   "apply_url": "https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+   "posted": "2026-12-30",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "simplify:af02021b-7220-4054-a1b3-4db74eabb1ad",
+   "company": "RWS",
+   "title": "AI Data Specialist - Maltese",
+   "location": "London, UK; Birkirkara, Malta; Sliema, Malta; SF; Detroit, MI; Brussels, Belgium; Rome, Metropolitan City of Rome Capital, Italy; Melbourne VIC, Australia ...",
+   "remote": false,
+   "url": "https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489/apply",
+   "apply_url": "https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489/apply",
+   "posted": "2026-12-30",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "simplify:b15dd65f-2233-40b4-90fd-c867f65c35c5",
+   "company": "City of Seattle",
+   "title": "Network GIS Assistant 1",
+   "location": "Seattle, WA",
+   "remote": false,
+   "url": "https://www.governmentjobs.com/careers/seattle/jobs/5589579-0",
+   "apply_url": "https://www.governmentjobs.com/careers/seattle/jobs/5589579-0",
+   "posted": "2026-12-22",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "simplify:c08c4d5c-0487-4b0f-9829-6851e062f4b9",
+   "company": "Innodata",
+   "title": "GIS Specialist - Agriculture, Project Based",
+   "location": "Remote in USA",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4560658009",
+   "apply_url": "https://job-boards.greenhouse.io/innodatainc/jobs/4560658009",
+   "posted": "2026-12-18",
+   "comp": "",
+   "early_career": true,
+   "sponsorship": "not_stated",
+   "group": "new-grad-list",
+   "source": "simplify",
+   "first_seen": "2026-12-30"
+  }
+ ],
+ "papers": [
+  {
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "url": "https://huggingface.co/papers/2612.45409",
+   "arxiv": "https://arxiv.org/abs/2612.45409",
+   "upvotes": 87,
+   "github": "https://github.com/YiMu-VidGen/YiMu",
+   "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu ...",
+   "published": "2026-12-28T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "When Agents Can Rewrite Model Weights",
+   "url": "https://huggingface.co/papers/2612.44245",
+   "arxiv": "https://arxiv.org/abs/2612.44245",
+   "upvotes": 84,
+   "github": "https://github.com/Xxxxxsun/weight-space-programming",
+   "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output ...",
+   "published": "2026-12-28T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "url": "https://huggingface.co/papers/2612.43788",
+   "arxiv": "https://arxiv.org/abs/2612.43788",
+   "upvotes": 45,
+   "github": "https://github.com/zmli6/ruler-si",
+   "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than ...",
+   "published": "2026-12-27T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+   "url": "https://huggingface.co/papers/2612.45443",
+   "arxiv": "https://arxiv.org/abs/2612.45443",
+   "upvotes": 34,
+   "github": "",
+   "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel ...",
+   "published": "2026-12-28T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+   "url": "https://huggingface.co/papers/2612.43893",
+   "arxiv": "https://arxiv.org/abs/2612.43893",
+   "upvotes": 32,
+   "github": "",
+   "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we ...",
+   "published": "2026-12-29T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+   "url": "https://huggingface.co/papers/2612.45348",
+   "arxiv": "https://arxiv.org/abs/2612.45348",
+   "upvotes": 22,
+   "github": "https://github.com/YiMu-VidGen/CodeWorld-Bench",
+   "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program ...",
+   "published": "2026-12-28T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "url": "https://huggingface.co/papers/2612.47147",
+   "arxiv": "https://arxiv.org/abs/2612.47147",
+   "upvotes": 20,
+   "github": "https://github.com/Sphere-AI-Lab/PixelWorld",
+   "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also ...",
+   "published": "2026-12-29T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "url": "https://huggingface.co/papers/2612.43752",
+   "arxiv": "https://arxiv.org/abs/2612.43752",
+   "upvotes": 20,
+   "github": "https://github.com/Suchenl/ManyWorlds",
+   "summary": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of ...",
+   "published": "2026-12-27T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "url": "https://huggingface.co/papers/2612.46746",
+   "arxiv": "https://arxiv.org/abs/2612.46746",
+   "upvotes": 16,
+   "github": "https://github.com/ACEEE-1222/LossSlice",
+   "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We ...",
+   "published": "2026-12-29T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  },
+  {
+   "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2612.37570",
+   "arxiv": "https://arxiv.org/abs/2612.37570",
+   "upvotes": 16,
+   "github": "https://github.com/microsoft/FocalRL",
+   "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage and the ideal action-specific credit: value shifts ...",
+   "published": "2026-12-22T00:00:00Z",
+   "source": "Hugging Face Daily Papers"
+  }
+ ],
+ "posts": [
+  {
+   "title": "The 2027 Tech Stack for Vibe Coding",
+   "url": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
+   "published": "2026-12-30T15:00:00Z",
+   "summary": "Learn what vibe coding really means, what changed in 2026, and how the nine layers of a modern stack fit together, with tools to pick for each layer and two starter stacks for developers and non-developers.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861",
+   "url": "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/",
+   "published": "2026-12-30T14:00:00Z",
+   "summary": "Claude encodes text as Prolog facts and SWI-Prolog answers each question with a checkable proof; across 84 formalisms, query grounding mattered most. The post LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861 appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
+   "url": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
+   "published": "2026-12-30T13:00:00Z",
+   "summary": "From zero-shot basics to production-grade techniques, here’s how to get consistent, reliable results from large language models in your data science work.",
+   "source": "KDnuggets",
+   "topic": "data-science"
+  },
+  {
+   "title": "Affine Transformations and Homography, Explained",
+   "url": "https://towardsdatascience.com/affine-transformations-and-homography-explained/",
+   "published": "2026-12-30T11:45:00Z",
+   "summary": "A visual derivation, from simple 2x2 transformations to the eigenvector that gives you the homography matrix The post Affine Transformations and Homography, Explained appeared first on Towards Data Science .",
+   "source": "Towards Data Science",
+   "topic": "data-science"
+  },
+  {
+   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+   "url": "https://latent.space/p/ainews-gemini-4-breach/",
+   "published": "2026-12-30T10:40:07Z",
+   "summary": "December 29, 2026 , CFP closes tomorrow!",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "The Future of Computing Is a Conversation , Kwindla Hultman Kramer, Deepgram",
+   "url": "https://latent.space/p/dailygram/",
+   "published": "2026-12-29T21:57:06Z",
+   "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+   "source": "Latent Space",
+   "topic": "ai-eng"
+  },
+  {
+   "title": "2026 Interconnects year in review",
+   "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "published": "2026-12-29T21:40:05Z",
+   "summary": "Four years writing every week about AI.",
+   "source": "Interconnects (Nathan Lambert)",
+   "topic": "post-training"
+  },
+  {
+   "title": "Datasette video advent calendar retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "published": "2026-12-29T20:24:35Z",
+   "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent ...",
+   "source": "Simon Willison",
+   "topic": "llm"
+  }
+ ],
+ "hn": [
+  {
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "discussion": "https://news.ycombinator.com/item?id=51114459",
+   "points": 1331,
+   "comments": 558,
+   "published": "2026-12-30T04:39:27Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "discussion": "https://news.ycombinator.com/item?id=51105330",
+   "points": 591,
+   "comments": 153,
+   "published": "2026-12-29T15:45:09Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "discussion": "https://news.ycombinator.com/item?id=51121955",
+   "points": 333,
+   "comments": 233,
+   "published": "2026-12-30T18:09:34Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Beating Neural Nets with Code",
+   "url": "https://trinkle23897.github.io/beating-neural-nets/",
+   "discussion": "https://news.ycombinator.com/item?id=51115249",
+   "points": 301,
+   "comments": 93,
+   "published": "2026-12-30T06:35:19Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Small, quirky, needy: building language models from scratch [video]",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "discussion": "https://news.ycombinator.com/item?id=51106023",
+   "points": 295,
+   "comments": 42,
+   "published": "2026-12-29T16:30:26Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Shrooms.md to recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "discussion": "https://news.ycombinator.com/item?id=51120843",
+   "points": 268,
+   "comments": 83,
+   "published": "2026-12-30T16:34:35Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+   "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+   "discussion": "https://news.ycombinator.com/item?id=51121758",
+   "points": 223,
+   "comments": 163,
+   "published": "2026-12-30T17:52:33Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+   "discussion": "https://news.ycombinator.com/item?id=51113632",
+   "points": 108,
+   "comments": 125,
+   "published": "2026-12-30T02:47:06Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Trust in Claude Is Eroding",
+   "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+   "discussion": "https://news.ycombinator.com/item?id=51109718",
+   "points": 108,
+   "comments": 28,
+   "published": "2026-12-29T20:46:58Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude 5.6 now bans genealogical research?",
+   "url": "https://imgur.com/a/3YQon9a",
+   "discussion": "https://news.ycombinator.com/item?id=51122825",
+   "points": 103,
+   "comments": 84,
+   "published": "2026-12-30T19:13:52Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+   "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+   "discussion": "https://news.ycombinator.com/item?id=51108219",
+   "points": 92,
+   "comments": 21,
+   "published": "2026-12-29T19:02:16Z",
+   "source": "Hacker News"
+  },
+  {
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "discussion": "https://news.ycombinator.com/item?id=51117896",
+   "points": 83,
+   "comments": 26,
+   "published": "2026-12-30T12:10:02Z",
+   "source": "Hacker News"
+  }
+ ],
+ "reddit": [],
+ "videos": [
+  {
+   "title": "Stanford EE292R AI and Data for Science | Autumn 2026 | Decoding Regulatory DNA with DL Models",
+   "url": "https://www.youtube.com/watch?v=t_v_KPj00EY",
+   "id": "t_v_KPj00EY",
+   "published": "2026-12-29T18:00:03Z",
+   "source": "Stanford Online"
+  }
+ ],
+ "interview_intel": [
+  {
+   "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+   "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+   "discussion": "https://news.ycombinator.com/item?id=51121758",
+   "points": 223,
+   "comments": 163,
+   "published": "2026-12-30T17:52:33Z",
+   "source": "Hacker News"
+  }
+ ],
+ "errors": [
+  {
+   "source": "jobs:ashby:browserbase",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "jobs:ashby:tavily",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "feed:Import AI",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "feed:Benn Stancil",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "reddit:datascience",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:cscareerquestions",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ]
+}
