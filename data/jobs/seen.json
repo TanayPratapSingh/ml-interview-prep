@@ -2030,5 +2030,7 @@
  "simplify:bb0716d2-2de2-4bbc-96d7-d626bfcf5d24": "2026-12-31",
  "simplify:0ede2cd3-8184-4d14-958a-6cacb045505d": "2026-12-31",
  "simplify:95b54e99-9c11-4927-b65f-6b45e61e43c2": "2026-12-31",
- "simplify:63aeb6b8-ac78-405d-bcee-883c0951cf71": "2027-01-01"
+ "simplify:63aeb6b8-ac78-405d-bcee-883c0951cf71": "2027-01-01",
+ "greenhouse:fivetran:8204090003": "2027-01-02",
+ "simplify:f3b03198-02a1-45ad-a969-18a559c1d6d5": "2027-01-02"
 }
